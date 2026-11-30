@@ -28,7 +28,7 @@ Paradoxalmente, apesar de sua devoção quase religiosa à antiguidade do própr
 
 Durante a [[A Invasão de Shou Lung]], há cinquenta anos, o nome do clã brilhou no campo de batalha graças à lendária **Tomoe Otsuke**, esposa do então senhor da casa e a maior arqueira da história de Kozakura. Desafiando a cautela inicial de seus próprios parentes, Tomoe cavalgou ao lado de [[Kenzaburo Masamune]] como um dos Sete Lanças, selando uma amizade pessoal profunda entre ela e o herói de [[Iki]].
 
-Anos após a guerra, Tomoe deu à luz dois filhos: [[Isshin Otsuke]] e [[Sayuri Otsuke]], morrendo tragicamente pouco tempo após o nascimento da caçula. Hoje, o legado daquela geração dividiu-se em caminhos irreconciliáveis: enquanto [[Sayuri Otsuke]] — afilhada de Kenzaburo — desapareceu sem deixar rastros, o futuro político e militar da casa repousa nas mãos ambiciosas e calculistas de [[Isshin Otsuke]].
+Anos após a guerra, Tomoe deu à luz dois filhos: [[Isshin Otsuke]] e [[Sayuri Otsuke]], morrendo tragicamente pouco tempo após o nascimento da caçula. Hoje, o legado daquela geração dividiu-se em caminhos irreconciliáveis: enquanto [[Sayuri Otsuke]] — afilhada de Kenzaburo — desapareceu há poucos meses sem deixar rastros, o futuro político e militar da casa repousa nas mãos ambiciosas e calculistas de [[Isshin Otsuke]].
 
 ## Movimentos no Tabuleiro Atual
 

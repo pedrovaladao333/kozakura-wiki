@@ -60,7 +60,7 @@ Catálogo completo de todos os verbetes do arquipélago de Kozakura.
 * **[[Date Masamune]]** — Atual líder do Clã Masamune e comandante dos Ceifeiros do Trovão; guerreiro carismático e pragmático de tapa-olho, elmo de lua crescente e armadura branca, preocupado com a longevidade do clã.
 * **[[Oda Nobunaga]]** — Senhor da guerra brilhante e implacável em ascensão do sul ao norte de Shinkoku, esmagando clãs rivais com pólvora, meritocracia e métodos não tradicionais.
 * **[[Isshin Otsuke]]** — Herdeiro de 30 anos do Clã Otsuke; víbora social carismática e megalomaníaca que odeia a irmã e acumula aliados, inimigos e vitórias políticas por todo o arquipélago.
-* **[[Sayuri Otsuke]]** — Irmã caçula de Isshin (22 anos), arqueira e pintora talentosa, tímida e avessa à corte; treinada pelo padrinho Kenzaburo Masamune, desapareceu de Kanshu pouco após o afastamento dele.
+* **[[Sayuri Otsuke]]** — Irmã caçula de Isshin (22 anos), arqueira e pintora talentosa, tímida e avessa à corte; treinada pelo padrinho Kenzaburo Masamune, desapareceu de Kanshu há poucos meses, uma década após o afastamento dele.
 * **[[Abe no Seimei]]** — Lendário grão-mestre do Onmyōdō da Era das Guerras Fragmentadas; astrônomo e exorcista que codificou a magia da corte em Asahichi e ergueu as barreiras espirituais contra as charnecas de Taramuri.
 * **[[Minamoto no Yoshitsune]]** — Brilhante e trágico estrategista da Era das Guerras Fragmentadas, treinado na juventude pelos Tengu do Monte Matsu e imortalizado nas baladas de *biwa* de Kozakura.
 * **[[Uesugi Kenshin]]** — O devoto "Dragão do Norte Nevado" de Shinkoku; senhor da guerra monástico que lidera os clãs do inverno contra o avanço de Oda Nobunaga e mantém rivalidade lendária com Takeda Shingen.

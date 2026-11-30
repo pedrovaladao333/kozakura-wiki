@@ -28,7 +28,7 @@ Essa conduta rendeu-lhe uma legião quase equivalente de **aliados fervorosos e 
 
 Entre os raros assuntos capazes de fazer o verniz polido de Isshin rachar está o nome de sua irmã mais nova, [[Sayuri Otsuke]]. A morte de Tomoe Otsuke pouco tempo após o nascimento de Sayuri lançou uma sombra permanente sobre a relação entre os irmãos. O ressentimento e o desprezo mútuo entre os dois nunca foram segredo dentro das muralhas de Otsukeichi.
 
-Enquanto Isshin dedicou toda a juventude a polir sua imagem política e consolidar alianças, encarava a timidez de Sayuri, seu desinteresse absoluto pelas cerimônias da corte e a predileção evidente de seu padrinho [[Kenzaburo Masamune]] por ela como afrontas irritantes ao decoro da casa. Quando Sayuri desapareceu de [[Kanshu]] logo após o afastamento de Kenzaburo, Isshin tratou o episódio com frieza calculada — mantendo o nome do clã acima de qualquer escândalo doméstico e concentrando-se sem distrações no prêmio maior: o destino de Kozakura.
+Enquanto Isshin dedicou toda a juventude a polir sua imagem política e consolidar alianças, encarava a timidez de Sayuri, seu desinteresse absoluto pelas cerimônias da corte e a predileção evidente de seu padrinho [[Kenzaburo Masamune]] por ela como afrontas irritantes ao decoro da casa. Quando Sayuri desapareceu de [[Kanshu]] há poucos meses, Isshin tratou o episódio com frieza calculada — mantendo o nome do clã acima de qualquer escândalo doméstico e concentrando-se sem distrações no prêmio maior: o destino de Kozakura.
 
 ## Ver Também
 * [[Clã Otsuke]]

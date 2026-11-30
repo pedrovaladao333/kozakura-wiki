@@ -49,7 +49,9 @@ Essa década inicial de triunfo, porém, sofreu um golpe silencioso há cerca de
 
 ## 5. O Crepúsculo Presente (Última Década)
 
-Há aproximadamente dez anos, envelhecido, [[Kenzaburo Masamune]] afastou-se de cena sem deixar paradeiro. Pouco depois, sua afilhada [[Sayuri Otsuke]] também desapareceu de [[Kanshu]]. Sem o peso moral do velho herói, o espectro da antiga Era das Guerras Fragmentadas retornou com força renovada: [[Oda Nobunaga]] marcha do sul ao norte de [[Shinkoku]] com pólvora e métodos novos, [[Shinshiro]] arde em disputas internas, [[Isshin Otsuke]] expande as ambições de [[Kanshu]], missionários da [[Igreja de Ilmater]] desafiam as hierarquias antigas e [[Michinaga Fujiwara]] governa nas sombras de um trono cada vez mais frágil.
+Há aproximadamente dez anos, envelhecido, [[Kenzaburo Masamune]] afastou-se de cena sem deixar paradeiro. Sem o peso moral do velho herói, o espectro da antiga Era das Guerras Fragmentadas retornou com força renovada: [[Oda Nobunaga]] marcha do sul ao norte de [[Shinkoku]] com pólvora e métodos novos, [[Shinshiro]] arde em disputas internas, [[Isshin Otsuke]] expande as ambições de [[Kanshu]], missionários da [[Igreja de Ilmater]] desafiam as hierarquias antigas e [[Michinaga Fujiwara]] governa nas sombras de um trono cada vez mais frágil.
+
+Há apenas poucos meses, a afilhada de Kenzaburo, [[Sayuri Otsuke]], também desapareceu de [[Kanshu]] sem aviso — uma ausência ainda recente, que alimenta boatos por todo o arquipélago.
 
 ## Ver Também
 * [[A Invasão de Shou Lung]]
