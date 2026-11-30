@@ -3,49 +3,33 @@ titulo: Igreja de Ilmater
 categoria: Clã e Facção
 regiao: Shinkoku / Taramuri (Origem em Faerûn)
 era: Atual
-resumo: A fé estrangeira do Deus Que Sofre, trazida a Kozakura por missionários insistentes de Sembia e Cormyr; acolhida com pragmatismo por alguns senhores, perseguida por outros e abraçada pelos humildes em Shinkoku e Taramuri.
+resumo: Fé estrangeira trazida por missionários de Sembia e Cormyr — forte em Shinkoku e em partes de Taramuri, protegida por uns daimyōs e perseguida por outros.
 tags: [faccao, religiao, ilmater, faerun, estrangeiros, shinkoku, taramuri, politica]
 ---
 
 # Igreja de Ilmater
 
-> *"Eles não pedem ouro nem oferecem glória na espada; apenas amarram cordas vermelhas nos pulsos, lavam as feridas dos leprosos e repetem que um deus distante suporta nossa dor. É justamente por isso que os senhores os temem tanto."*
-> — Relato de um escriba de [[Asahichi]] sobre os pregadores do porto
+Com o fim do isolamento depois da [[A Invasão de Shou Lung]], os navios mercantes trouxeram também missionários de **Sembia** e **Cormyr**, em Faerûn. Eles pregam **Ilmater**, o Deus Que Sofre, deus da compaixão, da resistência e dos oprimidos. Começaram como curiosidade de porto e hoje são parte da crise política.
 
-## Visão Geral
+## Os Missionários
 
-A **Igreja de Ilmater** representa a mais inesperada e controversa novidade espiritual a tocar o solo de Kozakura em séculos. Após a queda gradual do auto-isolamento que se seguiu à [[A Invasão de Shou Lung]], os mesmos ventos oceânicos que trouxeram mercadores de volta aos portos meridionais trouxeram também missionários obstinados vindos de terras remotas além-mar — sobretudo de **Sembia** e **Cormyr**, no distante continente de Faerûn.
+Desembarcaram em [[Taramuri]] e [[Shinkoku]], liderados por gente como [[Padre Francisco de Suzail]], com mantos simples e o símbolo das mãos atadas por cordas vermelhas. Trouxeram **curas milagrosas**, remédios, conhecimento de navegação e a disposição de aguentar humilhação sem revidar.
 
-Pregando a devoção a **Ilmater**, o Deus Que Sofre, da compaixão, da resistência e do alívio dos oprimidos, esses clérigos estrangeiros rapidamente deixaram de ser uma curiosidade portuária para se tornar um fator real — e explosivo — na crise política que sacode o arquipélago.
+Em geral, **não são bem-vindos**. Uma fé que iguala camponês e daimyō soa como incitação à revolta. Mas insistem: expulsos de uma vila, vão para a próxima; perseguidos numa província, voltam anos depois falando melhor a língua e com os hinos traduzidos.
 
-## Os Missionários de Sembia e Cormyr
+## Onde Estão
 
-Os primeiros pregadores desembarcaram nas costas de [[Taramuri]] e [[Shinkoku]] a bordo de navios mercantes ligados às rotas de comércio marítimo. Guiados por figuras incansáveis como o célebre [[Padre Francisco de Suzail]] e vestindo mantos simples marcados pelo símbolo das mãos atadas por cordas vermelhas, eles trouxeram consigo algo que nenhum discurso filosófico isolado conseguiria igualar: **milagres concretos de cura**, remédios desconhecidos, conhecimentos de navegação e uma disposição serena para suportar humilhações e violência sem revidar.
+* **[[Asahichi]]:** Capelas e hospícios nos cais e bairros pobres, para marinheiros mutilados, órfãos e gente sem clã. A corte do [[Imperador Shirakawa]] tolera enquanto não atrapalhar a etiqueta nem o comércio.
+* **[[Shinkoku]]:** Nas aldeias arrasadas pela guerra e pelos impostos, a mensagem de resistência ao sofrimento pegou. Surgiram redes de ajuda mútua, algumas clandestinas, que preocupam os senhores locais.
 
-De modo geral, a Igreja de Ilmater **não é bem-vinda** em Kozakura. Para muitos aristocratas e tradicionalistas, uma fé que prega a igualdade espiritual entre o camponês faminto e o daimyō nobre soa perigosamente próxima de uma incitação à rebelião. Ainda assim, os missionários demonstram uma insistência quase inquebrantável: expulsos de uma vila, caminham até a próxima; presos ou martirizados em uma província, retornam anos depois falando melhor a língua local e traduzindo seus hinos para versos compreensíveis ao povo comum.
+## Reações
 
-## Onde a Fé Criou Raízes
-
-Hoje, a presença mais visível e organizada da Igreja concentra-se em **[[Shinkoku]]** e em partes de **[[Taramuri]]**:
-
-* **Nos Portos de Taramuri:** Nos bairros mais pobres e nos cais movimentados de [[Asahichi]], os clérigos de Ilmater mantêm pequenas capelas de madeira e hospícios improvisados que acolhem marinheiros mutilados, órfãos, mendigos e trabalhadores sem clã. A corte do [[Imperador Shirakawa]] observa essa atividade com desconforto polido, tolerando-a apenas enquanto não perturba a etiqueta da capital nem os lucros do comércio marítimo.
-* **Nas Províncias de Shinkoku:** É nas terras castigadas pela guerra civil em [[Shinkoku]] que a mensagem de resistência ao sofrimento encontrou seu terreno mais fértil. Aldeias devastadas por impostos pesados e marchas de exércitos acolheram comunidades clandestinas ou abertas de fiéis ilmatarianos, criando redes de auxílio mútuo que preocupam senhores locais.
-
-## Entre Alianças Pragmáticas e Perseguição Sangrenta
-
-A reação dos grandes poderes de Kozakura diante da Igreja de Ilmater é profundamente dividida e revela as fraturas do momento histórico atual:
-
-* **Tolerância e Aliança Calculada:** Certos senhores pragmáticos — com destaque para o avanço estratégico de [[Oda Nobunaga]] em [[Shinkoku]] e alguns clãs menores ávidos por vantagens econômicas — protegem ou aliam-se discretamente aos missionários. Seu interesse raramente é teológico: os contatos dos clérigos com mercadores estrangeiros facilitam o acesso a bens raros, conhecimentos técnicos e rotas comerciais, além de servirem como contrapeso político contra o poder dos antigos mosteiros budistas.
-* **Hostilidade e Perseguição:** Por outro lado, clãs profundamente tradicionalistas — como o orgulhoso [[Clã Otsuke]] em [[Kanshu]] e diversos daimyōs conservadores de [[Shinkoku]] — tratam os pregadores como uma praga estrangeira que corrói a lealdade aos [[Os Kami|Kami]] e à hierarquia samurai. Em seus territórios, missões são incendiadas, conversos são forçados a renegar a fé e missionários capturados são frequentemente executados.
-* **Reação dos Templos Locais:** Sacerdotes xintoístas e os monges dos antigos templos budistas encaram a Igreja de Ilmater com desconfiança aberta. Embora reconheçam que os milagres de cura dos estrangeiros provêm de uma divindade genuína de além-mar, alertam os fiéis de que importar deuses estrangeiros que não nasceram da terra de Kozakura pode despertar o ciúme ou o desagrado dos [[Os Kami|Kami]] ancestrais.
-
-No meio desse fogo cruzado, a Igreja de Ilmater segue erguendo seus pequenos hospícios e amarrando suas cordas vermelhas — transformando cada cura e cada martírio em mais uma semente plantada no solo turbulento de Kozakura.
+* **Aliança pragmática:** [[Oda Nobunaga]] e alguns clãs menores protegem os missionários. O interesse não é religioso: os padres dão acesso a mercadores estrangeiros, técnicas e rotas, e servem de contrapeso aos mosteiros budistas.
+* **Perseguição:** O [[Clã Otsuke]] e vários daimyōs conservadores de Shinkoku tratam a igreja como praga estrangeira. Em suas terras, missões são queimadas, convertidos são forçados a renegar e missionários são executados.
+* **Templos locais:** Sacerdotes xintoístas e monges budistas admitem que as curas vêm de um deus real, mas avisam que importar deuses estrangeiros pode ofender os [[Os Kami|Kami]].
 
 ## Ver Também
-* [[Os Kami]]
-* [[Asahichi]]
-* [[Shinkoku]]
-* [[Oda Nobunaga]]
-* [[Clã Otsuke]]
 * [[Padre Francisco de Suzail]]
+* [[Os Kami]]
+* [[Oda Nobunaga]]
 * [[Presença de Shou Lung em Kozakura]]

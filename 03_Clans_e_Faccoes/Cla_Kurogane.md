@@ -3,38 +3,29 @@ titulo: Clã Kurogane
 categoria: Clã e Facção
 regiao: Shinkoku
 era: Atual
-resumo: Clã severo e tradicional de Shinshiro que controla as minas de ferro ocidentais e as antigas guildas de ferreiros; liderado por Kurogane Tetsuzan na disputa sangrenta contra o Clã Takahashi.
+resumo: Clã tradicional de Shinshiro liderado por Kurogane Tetsuzan; controla as minas do oeste e as guildas de ferreiros contra os Takahashi e forças externas.
 tags: [faccao, cla, shinkoku, shinshiro, metalurgia, kurogane, politica]
 ---
 
 # Clã Kurogane
 
-> *"O ouro derrete na primeira chama e a seda rasga com o vento; apenas o ferro batido mil vezes suporta o peso de um império."*
-> — Lema da Forja Ancestral do Clã Kurogane, em [[Shinshiro]]
+O **Clã Kurogane** é uma das duas casas que disputam [[Shinshiro]]. Descende de antigas famílias de armeiros e controla as minas de ferro do oeste, as forjas mais prestigiadas e a cidadela de pedra escura na margem oeste do rio.
 
-## Visão Geral
+O [[Clã Takahashi]] vê o aço como mercadoria. Os Kurogane o tratam como ofício sagrado, ligado aos [[Os Kami|Kami]] das montanhas e das forjas.
 
-O **Clã Kurogane** é uma das duas grandes casas locais que dilaceram o coração metalúrgico de [[Shinshiro]], em [[Shinkoku]]. Descendentes de antigas linhagens de armeiros e guardiões de minas, os Kurogane controlam as galerias de minério de ferro das encostas ocidentais, as forjas altas mais prestigiadas e a cidadela de pedra escura erguida na margem oeste do rio que corta a cidade.
+## Kurogane Tetsuzan
 
-Enquanto seus rivais do [[Clã Takahashi]] enxergam o aço como mercadoria de troca e poder financeiro, os Kurogane tratam a metalurgia como um ofício sagrado, ligado aos [[Os Kami|Kami]] das montanhas e das forjas.
+O líder é **Kurogane Tetsuzan**, 55 anos, mãos queimadas de brasa, voz grave e temperamento inflexível. Não usa seda e quase sempre aparece de armadura cinzenta forjada pelos antepassados.
 
-## Kurogane Tetsuzan e a Cultura da Bigorna
+O clã é aliado das **guildas tradicionais de ferreiros**. Seus guerreiros, de armadura especialmente pesada, defendem as minas contra sabotagem e impedem que qualquer senhor de fora controle o aço da cidade.
 
-O clã é liderado atualmente por **Kurogane Tetsuzan**, um veterano de cinquenta e cinco anos de mãos marcadas por queimaduras de brasa, voz grave e temperamento inflexível. Tetsuzan recusa-se a vestir sedas perfumadas ao estilo de [[Asahichi]] e raramente aparece em conselhos sem sua armadura cinzenta forjada pelos próprios ancestrais.
+## Três Frentes
 
-Sob sua liderança, o clã mantém uma aliança estreita com as **guildas tradicionais de mestres ferreiros** de [[Shinshiro]]. Seus guerreiros — conhecidos pela disciplina pesada e pelas armaduras excepcionalmente espessas — defendem os túneis de minério contra sabotagens noturnas e impedem que qualquer senhor externo imponha controle direto sobre a produção de aço da cidade.
-
-## Entre Rivais e Sombras Externas
-
-A sobrevivência do Clã Kurogane hoje depende de uma guerra fria constante em três frentes:
-
-* **Contra o [[Clã Takahashi]]:** A disputa diária pelas pontes e pelo controle do Conselho de [[Shinshiro]] já degenerou em incêndios suspeitos, emboscadas em becos enfumaçados e bloqueios de suprimentos. Os Kurogane desprezam os Takahashi como mercadores gananciosos que vendem aço a qualquer comprador.
-* **Contra a Sombra de [[Oda Nobunaga]]:** Tetsuzan vê o avanço de Nobunaga pelo sul de [[Shinkoku]] como uma ameaça existencial — especialmente por causa do uso de armas de pólvora que ameaçam tornar obsoleto o ofício secular da espada.
-* **A Cautela com [[Kanshu]]:** Embora emissários do [[Clã Otsuke]] tentem seduzir os Kurogane com ouro e cavalos em nome da "tradição samurai", Tetsuzan desconfia profundamente das intenções de [[Isshin Otsuke]], temendo trocar um invasor declarado por um senhor manipulador.
+* **[[Clã Takahashi]]:** A briga pelas pontes e pelo Conselho de Shinshiro já virou incêndios, emboscadas e bloqueios. Para os Kurogane, os Takahashi são comerciantes que vendem aço a qualquer um.
+* **[[Oda Nobunaga]]:** Tetsuzan o vê como ameaça existencial, sobretudo por causa das armas de fogo, que podem tornar a espada obsoleta.
+* **[[Clã Otsuke]]:** Os Otsuke oferecem ouro e cavalos em nome da tradição, mas Tetsuzan desconfia de [[Isshin Otsuke]] e não quer trocar um invasor declarado por um manipulador.
 
 ## Ver Também
 * [[Shinshiro]]
 * [[Clã Takahashi]]
-* [[Shinkoku]]
-* [[Oda Nobunaga]]
-* [[Clã Otsuke]]
+* [[Guilda dos Ferreiros Místicos]]

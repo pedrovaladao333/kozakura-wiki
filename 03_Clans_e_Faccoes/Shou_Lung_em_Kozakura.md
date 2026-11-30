@@ -3,45 +3,34 @@ titulo: Presença de Shou Lung em Kozakura
 categoria: Clã e Facção
 regiao: Asahichi (Taramuri) / Rotas Marítimas
 era: Atual
-resumo: A influente comunidade mercantil e diplomática do império continental de Shou Lung em Kozakura — da antiga inimizade de guerra à prosperidade dos bairros portuários de Asahichi sob a liderança de Mestre Liang Wei.
+resumo: A comunidade mercantil e diplomática do antigo inimigo em Asahichi, liderada por Mestre Liang Wei e apoiada por clãs que querem enfraquecer a nobreza imperial.
 tags: [faccao, shou-lung, comercio, asahichi, taramuri, politica, estrangeiros]
 ---
 
 # Presença de Shou Lung em Kozakura
 
-> *"Há cinquenta anos, nossas velas trouxeram ferro e fogo; hoje trazem seda, porcelana, chá e letras de crédito. O sábio sabe que o ouro atravessa muralhas que nenhuma catapulta consegue derrubar."*
-> — Mestre Liang Wei, líder da Guilda do Lótus Dourado em [[Asahichi]]
+**Shou Lung** é o império burocrático do continente, a oeste. Compartilha com Kozakura raízes antigas de escrita e filosofia, e também a memória recente da [[A Invasão de Shou Lung]]. Cinquenta anos depois, o antigo invasor é o maior parceiro comercial do arquipélago, com bairros inteiros em [[Asahichi]] e influência sobre nobres e clãs.
 
-## Visão Geral
+## Da Guerra ao Comércio
 
-Nenhum povo estrangeiro possui uma presença tão profunda, antiga e politicamente sensível em Kozakura quanto os **Shou Lungianos** — súditos do colossal império burocrático de **Shou Lung**, situado no continente a oeste. Separados do arquipélago por estreitos movimentados, os dois povos compartilham raízes culturais antigas na escrita, na poesia e na filosofia, mas também carregam a cicatriz ainda recente da [[A Invasão de Shou Lung]], travada há apenas cinquenta anos.
+Depois da derrota em [[Mifune]], Shou Lung passou por mudanças dinásticas. O novo governo desistiu da conquista e reconheceu a autoridade de [[Kenzaburo Masamune]] e do [[Imperador Shirakawa]].
 
-Hoje, paradoxalmente, o antigo invasor tornou-se o maior parceiro comercial do arquipélago. Com bairros inteiros prósperos em [[Asahichi]] e influência crescente sobre casas nobres e clãs provinciais, a comunidade de Shou Lung atua como um verdadeiro poder silencioso no equilíbrio econômico de Kozakura.
+Tratados abriram os portos de [[Taramuri]]. Shou Lung vende seda, porcelana, especiarias, livros, remédios e, cada vez mais, pólvora e técnicas de metalurgia. Leva de volta prata, aço de [[Shinshiro]], cedro, arte e peles de [[Oojime]].
 
-## Da Guerra à Reaproximação
+## O Bairro de Asahichi
 
-Após a derrota catastrófica da armada imperial nas praias de [[Mifune]] diante de [[Kenzaburo Masamune]], dos [[Os Sete Lanças e a Noite Pálida|Sete Lanças]] e da fúria marítima de [[Os Kami|Ryūjin]], a própria corte continental de Shou Lung passou por profundas mudanças dinásticas e administrativas. A nova liderança continental abandonou o projeto custoso de conquista militar e reconheceu a estatura diplomática inquestionável de Kenzaburo e do [[Imperador Shirakawa]].
+No porto da capital, os Shou Lungianos têm ruas inteiras de sobrados com telhados curvos, lanternas vermelhas, casas de chá, bancos e armazéns com guarda própria. Ao contrário dos missionários da [[Igreja de Ilmater]], circulam livremente e frequentam as mansões nobres.
 
-Ao longo das últimas quatro décadas, tratados comerciais cautelosos abriram os portos meridionais de [[Taramuri]]. O comércio explodiu: Shou Lung exporta para Kozakura sedas finíssimas, porcelanas azuis e brancas, especiarias, pergaminhos eruditos, medicamentos alquímicos e — de forma cada vez mais controversa — pólvora e conhecimentos metalúrgicos. Em troca, seus juncos gigantes retornam ao continente carregados de prata, aço refinado de [[Shinshiro]], madeira de cedro, obras de arte e peles raras vindas até do extremo norte de [[Oojime]].
+O homem mais influente da comunidade é **Mestre Liang Wei**, sexagenário, cortês e indecifrável, líder da *Guilda do Lótus Dourado*. Frequenta o círculo de [[Michinaga Fujiwara]], presenteia cortesãos como o [[Príncipe Genji]] e troca cartas com mercadores de Shinshiro e oficiais de [[Oda Nobunaga]].
 
-## O Bairro Continental de Asahichi e Mestre Liang Wei
+## O Jogo Político
 
-O coração dessa presença pulsa no distrito portuário de [[Asahichi]], onde os Shou Lungianos mantêm ruas inteiras de sobrados com telhados curvados, lanternas vermelhas, casas de chá renomadas, guildas bancárias e armazéns vigiados por guarda-costas continentais. Diferente dos missionários da [[Igreja de Ilmater]] — frequentemente vistos com desconfiança —, os mercadores de Shou Lung circulam com relativa liberdade, patrocinam banquetes refinados e são convidados regulares em mansões nobres.
-
-A figura mais influente dessa comunidade é **Mestre Liang Wei**, um diplomata mercantil sexagenário de modos impecáveis, sorriso impenetrável e leque de marfim sempre à mão. Líder da poderosa *Guilda do Lótus Dourado*, Liang Wei cultiva relações estreitas com o círculo de [[Michinaga Fujiwara]], oferece presentes raros a cortesãos vaidosos como o [[Príncipe Genji]] e mantém correspondência discreta com comerciantes de [[Shinshiro]] e até com oficiais de [[Oda Nobunaga]].
-
-## O Jogo Político do Ouro
-
-Por trás das taças de chá perfumado, todos os estrategistas de Kozakura compreendem que a presença de Shou Lung não é meramente comercial:
-
-* **Apoio de Clãs Provinciais:** Diversos clãs fora de [[Taramuri]] incentivam ativamente o comércio direto com Shou Lung e protegem seus entrepostos justamente para **enfraquecer o monopólio econômico da nobreza imperial** de [[Asahichi]].
-* **A Sombra da Pólvora:** Embora os tratados oficiais restrinjam a venda de armamentos pesados, contrabandistas continentais que operam entre [[Asahichi]] e o porto sem lei de [[Mifune|Abiko]] alimentam o apetite voraz de [[Oda Nobunaga]] e das facções de [[Shinshiro]] por pólvora e arcabuzes.
-* **Desconfiança Tradicionalista:** Para casas orgulhosas como o [[Clã Otsuke]] em [[Kanshu]] e guerreiros conservadores como [[Uesugi Kenshin]], a dependência crescente da capital em relação ao ouro de Shou Lung é vista como uma humilhação silenciosa — a prova de que o império continental está comprando lentamente aquilo que não conseguiu tomar pela espada em [[Mifune]].
+* **Clãs provinciais:** Vários clãs de fora de Taramuri protegem o comércio direto com Shou Lung justamente para **quebrar o monopólio da nobreza imperial**.
+* **Pólvora:** Os tratados proíbem armas pesadas, mas contrabandistas entre Asahichi e [[Mifune|Abiko]] abastecem Nobunaga e as facções de Shinshiro.
+* **Tradicionalistas:** Para o [[Clã Otsuke]] e [[Uesugi Kenshin]], a dependência do ouro de Shou Lung é uma humilhação: o império estaria comprando o que não conseguiu tomar pela espada.
 
 ## Ver Também
 * [[Asahichi]]
 * [[A Invasão de Shou Lung]]
-* [[Taramuri]]
 * [[Michinaga Fujiwara]]
-* [[Oda Nobunaga]]
 * [[Igreja de Ilmater]]

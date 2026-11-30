@@ -3,38 +3,30 @@ titulo: Trupes de Teatro Noh e Círculos de Bardos
 categoria: Clã e Facção
 regiao: Arquipélago de Kozakura
 era: Atual
-resumo: Companhias itinerantes de teatro Noh, compositores de waka e tocadores de biwa que atravessam fronteiras em guerra levando arte, histórias e segredos de ilha em ilha, sob a sombra literária de Murasaki Shikibu e Sei Shōnagon.
+resumo: Companhias de teatro Noh, poetas de waka e tocadores de biwa que cruzam as fronteiras levando arte e boatos, divididos entre as escolas de Murasaki Shikibu e Sei Shōnagon.
 tags: [faccao, cultura, bardos, noh, waka, biwa, murasaki-shikibu, sei-shonagon]
 ---
 
 # Trupes de Teatro Noh e Círculos de Bardos
 
-> *"O mensageiro de um daimyō é revistado no portão; o ator mascarado e o tocador de biwa entram pelo salão principal e ouvem até o que o senhor murmura enquanto dorme."*
-> — Provérbio dos artistas itinerantes de Kozakura
+> *"O mensageiro de um daimyō é revistado no portão; o ator mascarado e o tocador de biwa entram pelo salão principal."*
+> — Ditado dos artistas itinerantes
 
-## Visão Geral
+As **trupes de Noh**, os **poetas de *waka*** e os **tocadores de *biwa*** são das poucas pessoas que ainda cruzam livremente de [[Taramuri]] a [[Shinkoku]], [[Kanshu]] e [[Yarujima]]. Nobres e generais os recebem bem. Por isso guardam a memória oral, servem de diplomatas informais e colecionam mais boatos que qualquer espião.
 
-Em um arquipélago cada vez mais fragmentado por fronteiras armadas e suspeitas políticas, as **Trupes de Teatro Noh**, os **compositores de *waka*** e os **tocadores itinerantes de *biwa*** formam uma das raras redes que ainda cruzam livremente de [[Taramuri]] a [[Shinkoku]], [[Kanshu]] e [[Yarujima]].
+## As Duas Escolas
 
-Valorizados tanto pelos aristocratas de [[Asahichi]] quanto por generais endurecidos que buscam alívio antes das batalhas, esses artistas operam como guardiões da memória oral, diplomatas informais e — muitas vezes sem que seus anfitriões percebam — os maiores coletores de boatos e segredos de Kozakura.
+As obras de [[Murasaki Shikibu]] e [[Sei Shōnagon]] circulam copiadas à mão até nas estalagens mais distantes e dividem os artistas em duas escolas:
 
-## As Duas Grandes Musas dos Bardos
+* **Melancolia (*aware*):** Na linha de Murasaki. Peças de [[Artes e Entretenimento|Noh]] e baladas lentas sobre amores impossíveis, fantasmas e lendas como a [[A Vila dos Fantasmas e a Ponte Flutuante dos Sonhos|Ponte Flutuante dos Sonhos]].
+* **Espirituosidade (*okashi*):** Na linha de Sei. Sátiras, duelos improvisados de *waka* e listas irônicas que zombam de senhores arrogantes.
 
-Para qualquer bardo, poeta de *waka* ou dramaturgo que percorre o arquipélago, duas figuras vivas na corte de [[Asahichi]] já alcançaram estatura quase lendária: **[[Murasaki Shikibu]]** e **[[Sei Shōnagon]]**.
+## Companhias Conhecidas
 
-Suas obras circulam em cópias manuscritas até nas estalagens mais distantes de [[Shinkoku]] e [[Yarujima]], dividindo os próprios círculos de compositores em duas grandes escolas estéticas:
-* **Os Seguidores da Melancolia (*Aware*):** Inspirados por [[Murasaki Shikibu]], compõem peças de [[Artes e Entretenimento|Teatro Noh]] e baladas lentas sobre amores impossíveis, fantasmas presos ao passado e lendas misteriosas como a [[A Vila dos Fantasmas e a Ponte Flutuante dos Sonhos|Ponte Flutuante dos Sonhos]].
-* **Os Seguidores do Brilho Afiado (*Okashi*):** Inspirados pela língua veloz de [[Sei Shōnagon]], especializam-se em sátiras mordazes, duelos improvisados de *waka* e listas irônicas que ridicularizam discretamente senhores arrogantes sem perder o sorriso.
-
-## Companhias Famosas na Estrada
-
-Entre as dezenas de grupos que viajam pelas sete ilhas, dois círculos destacam-se como excelentes portas de entrada para viajantes e bardos:
-
-* **A Trupe da Máscara de Cipreste:** A companhia itinerante de Teatro Noh mais prestigiada de Kozakura. Financiada por patronos de [[Yarujima]] e [[Asahichi]], viaja de festival em festival carregando baús de máscaras antigas — algumas esculpidas em madeira consagrada que, dizem os supersticiosos, permitem ao ator enxergar espíritos reais na plateia.
-* **Os Cantores da Corda Partida:** Uma confraria solta de tocadores de *biwa* e poetas errantes que frequentam tavernas, a [[Casa Termal da Garça Branca]] e os portos de [[Iki]] e [[Shinkoku]]. São eles que mantêm vivas as epopeias de [[Minamoto no Yoshitsune]] e dos [[Os Sete Lanças e a Noite Pálida|Sete Lanças]] — e costumam saber antes de qualquer ministro onde o próximo exército vai marchar.
+* **Trupe da Máscara de Cipreste:** A companhia de Noh mais prestigiada, bancada por patronos de Yarujima e [[Asahichi]]. Carrega máscaras antigas; dizem que algumas, de madeira consagrada, deixam o ator ver os espíritos na plateia.
+* **Cantores da Corda Partida:** Confraria solta de tocadores de *biwa* que circula por tavernas, pela [[Casa Termal da Garça Branca]] e pelos portos de [[Iki]] e Shinkoku. Cantam [[Minamoto no Yoshitsune]] e os [[Os Sete Lanças e a Noite Pálida|Sete Lanças]] e costumam saber antes dos ministros para onde vai o próximo exército.
 
 ## Ver Também
 * [[Artes e Entretenimento]]
 * [[Murasaki Shikibu]]
 * [[Sei Shōnagon]]
-* [[Casa Termal da Garça Branca]]
