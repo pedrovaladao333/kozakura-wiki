@@ -3,20 +3,13 @@ titulo: Glossário de Kozakura
 categoria: Cultura e Religião
 regiao: Arquipélago de Kozakura
 era: Atual
-resumo: Guia prático de consulta rápida com os principais termos culturais, políticos, marciais, místicos e cotidianos usados em Kozakura — ideal para consultar durante a sessão de RPG.
+resumo: Consulta rápida dos termos políticos, religiosos, culturais e marciais usados em Kozakura, para ter à mão durante a sessão.
 tags: [glossario, referencia, cultura, termos, guia-dos-jogadores]
 ---
 
 # Glossário de Kozakura
 
-> *"Quem viaja sem conhecer o nome das coisas troca um santuário por uma estalagem e uma reverência por um insulto."*
-> — Anotação de margem nos cadernos de [[Lady Sarashina]]
-
-## Como Usar Este Glossário
-
-Este verbete reúne, em consulta rápida, os termos tradicionais que aparecem com frequência pela enciclopédia e na mesa de jogo. Para detalhes aprofundados sobre moeda, etiqueta e regras de criação de personagens, consulte também [[Vida Cotidiana, Moeda e Etiqueta]] e o [[00_GUIA_DOS_JOGADORES|Guia dos Jogadores]].
-
----
+Termos que aparecem com frequência na wiki e na mesa. Para moeda e etiqueta, ver [[Vida Cotidiana, Moeda e Etiqueta]]; para criação de personagem, o [[00_GUIA_DOS_JOGADORES|Guia dos Jogadores]].
 
 ## Política, Sociedade e Guerra
 
@@ -32,8 +25,6 @@ Este verbete reúne, em consulta rápida, os termos tradicionais que aparecem co
 | **Tenshu** | A torre principal monumental de um castelo fortificado, como a torre de sete andares do [[Castelo de Azuchi]]. |
 | **Wakō** | Piratas costeiros e contrabandistas que atuam esporadicamente nos estreitos do sul e oeste (mas evitam os mares gelados do norte). |
 | **Yabusame** | A arte tradicional e aristocrática da arquearia montada a cavalo, célebre nas pradarias de [[Kanshu]]. |
-
----
 
 ## Fé, Magia e Sobrenatural
 
@@ -52,8 +43,6 @@ Este verbete reúne, em consulta rápida, os termos tradicionais que aparecem co
 | **Sōhei** | Monges guerreiros armados que defendem os antigos templos budistas do [[Monte Matsu]], tendo [[Musashibō Benkei]] como seu maior símbolo. |
 | **Torii** | Portão tradicional (geralmente vermelho vermelhão) que marca a passagem do mundo profano para o solo sagrado de um santuário. |
 | **Yōkai** | Criaturas sobrenaturais, assombrações e espíritos estranhos ou perigosos do folclore — de *Kappas* e *Tsukumogami* a *Umibōzu* e *Hannya*. |
-
----
 
 ## Cultura, Artes e Vida Cotidiana
 
@@ -76,8 +65,6 @@ Este verbete reúne, em consulta rápida, os termos tradicionais que aparecem co
 | **Waka** | Poema clássico de 31 sílabas (5-7-5-7-7), usado como teste de elegância, carta diplomática e troca amorosa na corte. |
 | **Yokozuna** | Título máximo de grão-campeão do sumô sagrado, hoje ostentado por [[Ōzora, o Colosso de Quatro Braços]]. |
 | **Yukar** | Cantos épicos orais tradicionais do [[Povos e Linhagens de Kozakura|Povo Ainu]] em [[Oojime]]. |
-
----
 
 ## Armas e Armaduras Típicas
 
