@@ -45,7 +45,7 @@ A vitória sangrenta nas praias de [[Mifune]] — acompanhada pela ascensão de 
 
 Nas décadas que se seguiram à guerra, Kozakura viveu uma era de prosperidade inédita. Kenzaburo fundou os quarenta e seis [[Ceifeiros do Trovão]] para proteger a capital, o comércio diplomático com Shou Lung floresceu em [[Asahichi]] e os companheiros sobreviventes da guerra deixaram marcas profundas na corte, nos exércitos e até nas sombras de [[Mifune]].
 
-Essa década inicial de triunfo, porém, sofreu um golpe silencioso há cerca de **quarenta anos**, quando os [[Os Sete Lanças e a Noite Pálida|Sete Lanças]] partiram em uma missão secreta rumo ao distante continente de Faerûn — da qual apenas [[Kenzaburo Masamune]] e Tomoe Otsuke retornaram com vida. Mesmo assim, a presença viva de Kenzaburo manteve a paz interna por mais três décadas.
+Essa década inicial de triunfo, porém, sofreu um golpe silencioso há cerca de **quarenta anos**, quando os [[Os Sete Lanças e a Noite Pálida|Sete Lanças]] partiram em uma missão secreta rumo ao distante continente de Faerûn — da qual apenas [[Kenzaburo Masamune]] e [[Tomoe Otsuke]] retornaram com vida. Mesmo assim, a presença viva de Kenzaburo manteve a paz interna por mais três décadas.
 
 ## 5. O Crepúsculo Presente (Última Década)
 

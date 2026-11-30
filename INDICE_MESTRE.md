@@ -75,6 +75,7 @@ Catálogo completo de todos os verbetes do arquipélago de Kozakura.
 * **[[Mestra Kiyoko]]** — Discípula excêntrica e brilhante da Princesa Takiyasha-hime; dirige o Centro de Pesquisa Mágica em Asahichi e guarda seus arquivos contra curiosos de Shou Lung e da Igreja de Ilmater.
 * **[[Princesa Takiyasha-hime]]** — Nobre rebelde dos Sete Lanças que dominou a conjuração de *yōkai*, fundou o Centro de Pesquisa Mágica em Asahichi, ocultou cinco pergaminhos proibidos e morreu na expedição a Faerûn.
 * **[[Hattori Hanzō]]** — Enigmático grão-mestre da Guilda dos Ferreiros Místicos em Shinshiro; antigo guerreiro sombrio que hoje forja lâminas espirituais e não se curva a nenhum daimyō.
+* **[[Tomoe Otsuke]]** — Maior arqueira da história de Kozakura e heroína dos Sete Lanças; mulher brava e indomável que enfrentou um casamento infeliz em Kanshu, sobreviveu à expedição a Faerûn com Kenzaburo e foi mãe de Isshin e Sayuri.
 
 ## Cultura e Religião (`05_Cultura_e_Religiao/`)
 * **[[Gyoubu]]** — Outrora um deus-macaco menor, ascendeu ao Monte Celestia, derrotou o dragão Rairyu e tornou-se o atual Deus do Trovão de Kozakura (Gyoubu-raikami) e patrono do Clã Masamune.
@@ -85,6 +86,7 @@ Catálogo completo de todos os verbetes do arquipélago de Kozakura.
 * **[[Vida Cotidiana, Moeda e Etiqueta]]** — Guia prático para jogadores misturando a pompa cortesã de Asahichi e o cotidiano marcial das províncias: hierarquia, moedas (*ryō*, *bu*, *mon*, *koku*), gastronomia, *onsen* e viagens.
 * **[[Artes e Entretenimento]]** — Expressões culturais de Kozakura: Teatro Noh, Nikki Bungaku, pintura de Kanshu, poesia Waka, Cerimônia do Chá, Sumô sagrado e o jogo noturno do Hyaku Monogatari.
 * **[[Calendário e Festivais Sazonais]]** — As celebrações das quatro estações: Festival das Cerejeiras em Yarujima, Obon e a Noite do Trovão em honra a Gyoubu no verão, Contemplação da Lua em Asahichi no outono e o Rito das Auroras em Oojime no inverno.
+* **[[Glossário de Kozakura]]** — Guia de consulta rápida com os principais termos políticos, religiosos, artísticos, cotidianos e marciais usados na wiki e na mesa de jogo.
 
 ## Povos e Linhagens (`06_Povos_e_Linhagens/`)
 * **[[Povos e Linhagens de Kozakura]]** — Panorama demográfico do arquipélago fechado: humanos (Kozakuranos e Povo Ainu), Tengu, Korobokuru, híbridos da fauna japonesa e as raríssimas visitas de outras raças de Faerûn.

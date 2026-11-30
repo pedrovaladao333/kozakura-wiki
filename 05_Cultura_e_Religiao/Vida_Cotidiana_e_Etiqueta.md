@@ -54,3 +54,4 @@ Como Kozakura é um arquipélago cortado por estreitos imprevisíveis, viajar si
 * [[Presença de Shou Lung em Kozakura]]
 * [[Yōkai e Folclore de Kozakura]]
 * [[Calendário e Festivais Sazonais]]
+* [[Glossário de Kozakura]]

@@ -30,7 +30,7 @@ A amizade entre o samurai e a divindade tornou-se tão profunda que, nos momento
 
 ## O Guardião da Paz e o Desaparecimento
 
-Após a derrota de Shou Lung e a ascensão de [[Gyoubu]] como o novo deus do trovão de Kozakura, Kenzaburo recusou honrarias excessivas ou ambições de governo. Em vez de tomar o poder para si, reergueu o [[Clã Masamune]] sob novos princípios de honra, instituiu os [[Ceifeiros do Trovão]] como guarda pessoal do [[Imperador Shirakawa]] e usou seu prestígio imenso para apaziguar disputas entre clãs e consolidar a paz diplomática com o continente. Essa paz, contudo, foi marcada por uma ferida que jamais cicatrizou: dez anos após a vitória em Mifune, Kenzaburo partiu com os [[Os Sete Lanças e a Noite Pálida|Sete Lanças]] em uma missão secreta rumo a Faerûn, da qual apenas ele e Tomoe Otsuke voltaram vivos. Incapaz de apagar a perda dos cinco amigos — murmurando apenas, nas raras vezes em que tocava no assunto, sobre "a noite pálida que ceifa vidas" —, Kenzaburo guardou profunda devoção aos laços sobreviventes, tornando-se padrinho e mestre de infância da filha caçula de Tomoe, [[Sayuri Otsuke]], em [[Kanshu]].
+Após a derrota de Shou Lung e a ascensão de [[Gyoubu]] como o novo deus do trovão de Kozakura, Kenzaburo recusou honrarias excessivas ou ambições de governo. Em vez de tomar o poder para si, reergueu o [[Clã Masamune]] sob novos princípios de honra, instituiu os [[Ceifeiros do Trovão]] como guarda pessoal do [[Imperador Shirakawa]] e usou seu prestígio imenso para apaziguar disputas entre clãs e consolidar a paz diplomática com o continente. Essa paz, contudo, foi marcada por uma ferida que jamais cicatrizou: dez anos após a vitória em Mifune, Kenzaburo partiu com os [[Os Sete Lanças e a Noite Pálida|Sete Lanças]] em uma missão secreta rumo a Faerûn, da qual apenas ele e [[Tomoe Otsuke]] voltaram vivos. Incapaz de apagar a perda dos cinco amigos — murmurando apenas, nas raras vezes em que tocava no assunto, sobre "a noite pálida que ceifa vidas" —, Kenzaburo guardou profunda devoção aos laços sobreviventes, tornando-se padrinho e mestre de infância da filha caçula de Tomoe, [[Sayuri Otsuke]], em [[Kanshu]].
 
 Há cerca de uma década, já profundamente envelhecido, Kenzaburo simplesmente deixou [[Asahichi]] sem cerimônias de despedida, sem proclamações e sem indicar para onde seguia. Acredita-se que desejasse apenas um fim de vida tranquilo, longe do alarde das cortes e das disputas políticas.
 
@@ -47,3 +47,4 @@ O paradoxo de sua saída silenciosa é sentido hoje em cada ilha do arquipélago
 * [[Sayuri Otsuke]]
 * [[Os Sete Lanças e a Noite Pálida]]
 * [[Caçadores de Yōkai]]
+* [[Tomoe Otsuke]]

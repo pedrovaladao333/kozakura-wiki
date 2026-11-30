@@ -29,7 +29,7 @@ Desconcertado e revoltado com a traição de sua própria casa, um [[Kenzaburo M
 Ao longo dessa travessia desesperada pelas ilhas, Kenzaburo forjou laços inquebrantáveis com seis figuras vindas de camadas completamente distintas da sociedade kozakurana. Ao lado de Kenzaburo, eles entraram para as crônicas e baladas de *biwa* como os **Sete Lanças**:
 
 * **[[Princesa Takiyasha-hime]]:** Uma nobre fugitiva que abandonara o tédio asfixiante dos salões imperiais. Dominando [[Onmyōdō e as Artes Mágicas|artes arcanas proibidas e antigas de conjuração]], ela era capaz de convocar e comandar legiões de *yōkai* em plena batalha, transformando o terror noturno em arma defensiva.
-* **Tomoe Otsuke:** Reverenciada como a maior arqueira da história de Kozakura. Casada com o chefe do tradicional [[Clã Otsuke]], Tomoe desafiou a cautela política de [[Kanshu]] para cavalgar ao lado de Kenzaburo; anos após a guerra, daria à luz dois filhos que herdariam o peso de seu nome: [[Isshin Otsuke]] e [[Sayuri Otsuke]].
+* **[[Tomoe Otsuke]]:** Reverenciada como a maior arqueira da história de Kozakura. Casada com o chefe do tradicional [[Clã Otsuke]], Tomoe desafiou a cautela política de [[Kanshu]] para cavalgar ao lado de Kenzaburo; anos após a guerra, daria à luz dois filhos que herdariam o peso de seu nome: [[Isshin Otsuke]] e [[Sayuri Otsuke]].
 * **Asakura Takeo:** Um pescador pobre de mãos calejadas que, empunhando uma lança *yari*, revelou um instinto marcial prodigioso, provando diante dos nobres que a grandeza no campo de batalha não depende de linhagem.
 * **Tachibana Kaede:** Um *rōnin* marcado por erros passados que encontrou na causa de Kenzaburo o caminho de sua redenção, reconquistando o título e a honra de verdadeiro samurai antes do fim da campanha.
 * **Kuroda Jinbei:** Um guerreiro das sombras — considerado pelos historiadores um dos grandes precursores das artes furtivas modernas — que semeava o pânico entre os oficiais invasores manejando uma *kusarigama* com precisão letal.
@@ -62,3 +62,4 @@ Nos anos seguintes, mudanças imperiais na própria Shou Lung — somadas ao res
 * [[Os Sete Lanças e a Noite Pálida]]
 * [[Princesa Takiyasha-hime]]
 * [[O Grande Junco Encalhado de Mifune]]
+* [[Tomoe Otsuke]]

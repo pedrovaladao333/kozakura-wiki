@@ -16,7 +16,7 @@ tags: [guia-dos-jogadores, criacao-de-personagem, classes, racas, equipamentos, 
 
 Kozakura utiliza as regras, sistemas, raças e magias de **Dungeons & Dragons**, inserido no mundo de Toril (Forgotten Realms), mas sua história, cultura e política formam um arquipélago próprio — um encontro turbulento entre o refinamento poético da corte imperial de [[Asahichi]] e a brutalidade marcial de clãs samurais à beira da guerra civil.
 
-Você não precisa ler toda a enciclopédia antes da primeira sessão. Este guia reúne tudo o que você precisa para criar um personagem vivo, coerente e perfeitamente conectado ao cenário. Para uma visão panorâmica do momento histórico atual, vale dar uma olhada também na [[00_BIBLIA_DO_CENARIO|Bíblia do Cenário]].
+Você não precisa ler toda a enciclopédia antes da primeira sessão. Este guia reúne tudo o que você precisa para criar um personagem vivo, coerente e perfeitamente conectado ao cenário. Para uma visão panorâmica do momento histórico atual, vale dar uma olhada também na [[00_BIBLIA_DO_CENARIO|Bíblia do Cenário]] e manter por perto o [[Glossário de Kozakura]] para consulta rápida dos termos tradicionais durante a mesa.
 
 ---
 
@@ -48,7 +48,7 @@ Contudo, como Kozakura permaneceu fechado em si mesmo por séculos, **incentiva-
 | **Clérigo** | Sacerdote (*kannushi*) ou sacerdotisa (*miko*) dos [[Os Kami|Kami]] (Amaterasu, Susanoo, Ryūjin, [[Gyoubu|Gyoubu-raikami]], Inari), ou missionário estrangeiro da [[Igreja de Ilmater]] ligado a [[Padre Francisco de Suzail]]. |
 | **Druida** | Xamã do Povo Ainu seguindo os passos de [[Pirika, a Xamã das Auroras]] em [[Oojime]], asceta eremita do *Shugendō* nos karsts de [[Shinkoku]] ou guardião espiritual das florestas antigas de [[Yarujima]]. |
 | **Feiticeiro** | Mortal nascido com sangue tocado por um *Kami*, por uma *kitsune* ancestral (como nas lendas sobre [[Abe no Seimei]]), pelo trovão de [[Gyoubu]] ou pela magia selvagem das auroras do norte. |
-| **Guerreiro** | Samurai tradicional de [[Kanshu]], cavaleiro pesado de [[Takeda Shingen]], soldado disciplinado de [[Uesugi Kenshin]], *ashigaru* veterano de [[Oda Nobunaga]], *rōnin* errante de [[Mifune|Abiko]] ou arqueiro formado na escola de [[Sayuri Otsuke]] e Tomoe. |
+| **Guerreiro** | Samurai tradicional de [[Kanshu]], cavaleiro pesado de [[Takeda Shingen]], soldado disciplinado de [[Uesugi Kenshin]], *ashigaru* veterano de [[Oda Nobunaga]], *rōnin* errante de [[Mifune|Abiko]] ou arqueiro formado na escola de [[Tomoe Otsuke]] e [[Sayuri Otsuke]]. |
 | **Ladino** | *Shinobi* de clãs menores (fora dos Fujibayashi), batedor de guerra, espião cortesão em [[Asahichi]], contrabandista ou pirata costeiro (*wakō*) dos mares do sul e oeste. |
 | **Mago** | Erudito *Onmyōji* da corte de [[Asahichi]] (usando talismãs *ofuda*, selos e *shikigami*), pesquisador do pavilhão de [[Mestra Kiyoko]] ou estudioso estrangeiro vindo de Shou Lung ou Faerûn. |
 | **Monge** | Monge guerreiro (*sōhei*) ou místico do *Shugendō* dos mosteiros do [[Monte Matsu]] (no espírito de [[Musashibō Benkei]]), asceta das falésias de [[Iki]] ou discípulo dos santuários de [[Yarujima]]. |
@@ -131,3 +131,4 @@ Antes da Sessão 0, experimente responder em duas ou três frases a estas cinco 
 * [[Caçadores de Yōkai]]
 * [[Guilda dos Ferreiros Místicos]]
 * [[Trupes de Teatro Noh e Círculos de Bardos]]
+* [[Glossário de Kozakura]]

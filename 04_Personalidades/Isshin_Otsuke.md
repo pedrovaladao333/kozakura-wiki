@@ -14,7 +14,7 @@ tags: [personalidade, kanshu, cla-otsuke, politica, antagonista, nobreza]
 
 ## Visão Geral
 
-Aos trinta anos de idade, **Isshin Otsuke** é o atual herdeiro e principal força motriz do antiquíssimo [[Clã Otsuke]] de [[Kanshu]]. Filho mais velho da lendária arqueira Tomoe Otsuke — heroína da [[A Invasão de Shou Lung]] —, Isshin herdou o prestígio de uma linhagem imaculada, mas substituiu a nobreza guerreira da mãe por um cálculo frio, uma ambição desmedida e um talento assustador para a manipulação humana.
+Aos trinta anos de idade, **Isshin Otsuke** é o atual herdeiro e principal força motriz do antiquíssimo [[Clã Otsuke]] de [[Kanshu]]. Filho mais velho da lendária arqueira [[Tomoe Otsuke]] — heroína da [[A Invasão de Shou Lung]] —, Isshin herdou o prestígio de uma linhagem imaculada, mas substituiu a nobreza guerreira da mãe por um cálculo frio, uma ambição desmedida e um talento assustador para a manipulação humana.
 
 Amplamente conhecido nas cortes, mercados e fortalezas de quase todas as ilhas, Isshin é descrito em voz baixa por rivais e observadores como uma verdadeira **víbora social**. Ele não precisa gritar ordens nem exibir brutalidade gratuita em praça pública: sua megalomania é elástica, adaptando-se com perfeição camaleônica a cada sala em que entra.
 
@@ -36,3 +36,4 @@ Enquanto Isshin dedicou toda a juventude a polir sua imagem política e consolid
 * [[Kanshu]]
 * [[Michinaga Fujiwara]]
 * [[Shinshiro]]
+* [[Tomoe Otsuke]]

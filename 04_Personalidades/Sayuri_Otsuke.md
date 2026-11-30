@@ -14,7 +14,7 @@ tags: [personalidade, kanshu, cla-otsuke, desaparecida, artes, arco]
 
 ## Visão Geral
 
-**Sayuri Otsuke**, hoje com vinte e dois anos, é a filha mais nova da lendária arqueira Tomoe Otsuke e irmã caçula de [[Isshin Otsuke]]. Embora pertença à linhagem principal do poderoso [[Clã Otsuke]] de [[Kanshu]], seu nome hoje é pronunciado quase sempre no passado ou acompanhado de um silêncio constrangido: há poucos meses, sem aviso nem despedida, Sayuri desapareceu de sua terra natal e desde então não voltou a ser vista em Otsukeichi.
+**Sayuri Otsuke**, hoje com vinte e dois anos, é a filha mais nova da lendária arqueira [[Tomoe Otsuke]] e irmã caçula de [[Isshin Otsuke]]. Embora pertença à linhagem principal do poderoso [[Clã Otsuke]] de [[Kanshu]], seu nome hoje é pronunciado quase sempre no passado ou acompanhado de um silêncio constrangido: há poucos meses, sem aviso nem despedida, Sayuri desapareceu de sua terra natal e desde então não voltou a ser vista em Otsukeichi.
 
 Para o público geral e os cronistas das ilhas, o que se sabe sobre Sayuri compõe o retrato de uma jovem brilhante e fora de lugar — uma artista e arqueira nata que jamais suportou o peso sufocante das máscaras sociais de sua própria casa.
 
@@ -22,7 +22,7 @@ Para o público geral e os cronistas das ilhas, o que se sabe sobre Sayuri comp�
 
 A vida de Sayuri começou sob o peso de uma perda que marcou sua família para sempre: sua mãe, Tomoe Otsuke — uma das heroínas dos Sete Lanças na [[A Invasão de Shou Lung]] —, faleceu pouco tempo após seu nascimento. Crescendo sob a sombra dessa memória e diante da hostilidade aberta de seu irmão mais velho, [[Isshin Otsuke]], Sayuri desenvolveu um temperamento reservado e tímido.
 
-Apesar da timidez, seus talentos precoces chamaram a atenção de todos em Otsukeichi. Ela herdou a aptidão extraordinária da mãe com o **arco**, demonstrando uma precisão serena que impressionava até os mestres mais severos do clã, e revelou igualmente um dom raro para a **pintura**, passando horas silenciosas longe dos salões formais com pincéis e tinta.
+Apesar da timidez, seus talentos precoces chamaram a atenção de todos em Otsukeichi. Quem conheceu [[Tomoe Otsuke]] em vida costumava comentar que **Sayuri era extremamente parecida com a mãe** — não apenas nos traços, mas na aptidão extraordinária com o **arco**, demonstrando uma precisão serena que impressionava até os mestres mais severos do clã, e revelou igualmente um dom raro para a **pintura**, passando horas silenciosas longe dos salões formais com pincéis e tinta.
 
 Em contrapartida, Sayuri demonstrava total falta de paciência para cerimônias sociais, banquetes políticos e as intrigas minuciosas da vida cortesã — uma postura que chocava os anciãos arrogantes de [[Kanshu]] e alimentava o desprezo constante de [[Isshin Otsuke]].
 
@@ -42,3 +42,4 @@ Nos mercados de Otsukeichi e nas conversas de viajantes pelas ilhas, especulaç�
 * [[Kenzaburo Masamune]]
 * [[Kanshu]]
 * [[A Invasão de Shou Lung]]
+* [[Tomoe Otsuke]]
