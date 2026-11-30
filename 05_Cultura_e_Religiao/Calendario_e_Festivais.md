@@ -35,6 +35,10 @@ Sob o céu límpido e fresco do outono, a celebração volta-se para a serenidad
 
 Enquanto o norte de [[Shinkoku]] fecha-se sob nevascas e as famílias do sul limpam suas casas para espantar o azar antes da virada do ano, o grande espetáculo místico do inverno pertence à ilha gelada de **[[Oojime]]**. Nas noites mais longas da estação, [[Pirika, a Xamã das Auroras]] acende grandes fogueiras de cedro azulado na fronteira da taiga perto de [[Oojime|Oga]]. Entre cantos *yukar*, oferendas de salmão seco e o brilho verde das auroras no céu, o Povo Ainu, os capitães Nortenhos de passagem e — dizem as lendas — olhos silenciosos dos [[Povos e Linhagens de Kozakura|Korobokuru]] ocultos entre os pinheiros renovam o pacto antigo com os [[Os Kami|kamuy]] do inverno.
 
+## Celebrações Extraordinárias: Os Grandes Festivais Imperiais
+
+Além do ciclo anual das quatro estações, a corte de [[Asahichi]] ocasionalmente convoca grandes celebrações extraordinárias para marcar décadas de paz ou jubileus do trono. A mais memorável da história recente foi o **[[Grande Festival Imperial da Concórdia]]**, realizado há quatorze anos — a última ocasião em que os maiores clãs de todas as ilhas se reuniram pacificamente nos jardins imperiais antes do afastamento de [[Kenzaburo Masamune]].
+
 ## Ver Também
 * [[Vida Cotidiana, Moeda e Etiqueta]]
 * [[Artes e Entretenimento]]
@@ -42,3 +46,4 @@ Enquanto o norte de [[Shinkoku]] fecha-se sob nevascas e as famílias do sul lim
 * [[Gyoubu]]
 * [[Oojime]]
 * [[Os Kami]]
+* [[Grande Festival Imperial da Concórdia]]

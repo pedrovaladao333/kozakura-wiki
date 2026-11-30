@@ -20,7 +20,7 @@ Amplamente conhecido nas cortes, mercados e fortalezas de quase todas as ilhas, 
 
 ## A Arte da Máscara
 
-O que torna Isshin particularmente perigoso é o fato de seu carisma funcionar. Diante dos anciãos tradicionalistas de Otsukeichi, apresenta-se como o guardião impecável do orgulho samurai e das artes clássicas de [[Kanshu]]. Diante de mercadores e senhores pragmáticos de [[Shinshiro]], mostra-se um negociador generoso, moderno e disposto a recompensar quem aposta no lado vencedor. E nos salões silenciosos de [[Asahichi]] — onde seus mensageiros circulam com frequência suspeita junto ao círculo de [[Michinaga Fujiwara]] —, sabe vestir a elegância cortês com a mesma naturalidade com que esconde uma adaga.
+O que torna Isshin particularmente perigoso é o fato de seu carisma funcionar desde muito cedo: ainda aos **dezesseis anos**, durante o [[Grande Festival Imperial da Concórdia]] em [[Asahichi]], ele assombrou veteranos e ministros com um discurso de eloquência impecável que silenciou disputas entre clãs e lhe rendeu a atenção imediata de [[Michinaga Fujiwara]]. Diante dos anciãos tradicionalistas de Otsukeichi, apresenta-se como o guardião impecável do orgulho samurai e das artes clássicas de [[Kanshu]]. Diante de mercadores e senhores pragmáticos de [[Shinshiro]], mostra-se um negociador generoso, moderno e disposto a recompensar quem aposta no lado vencedor. E nos salões silenciosos de [[Asahichi]] — onde seus mensageiros circulam com frequência suspeita junto ao círculo de [[Michinaga Fujiwara]] —, sabe vestir a elegância cortês com a mesma naturalidade com que esconde uma adaga.
 
 Essa conduta rendeu-lhe uma legião quase equivalente de **aliados fervorosos e inimigos mortais**. Ainda assim, até aqueles que o detestam são obrigados a reconhecer uma verdade incômoda: a ambição implacável de Isshin está dando resultados. Sob sua condução, a influência econômica e militar do [[Clã Otsuke]] expandiu-se para além das pradarias de [[Kanshu]], fincando raízes profundas na disputa pelo ferro de [[Shinshiro]] e transformando o clã em um dos grandes eixos de poder diante do declínio do [[Imperador Shirakawa]].
 
@@ -37,3 +37,4 @@ Enquanto Isshin dedicou toda a juventude a polir sua imagem política e consolid
 * [[Michinaga Fujiwara]]
 * [[Shinshiro]]
 * [[Tomoe Otsuke]]
+* [[Grande Festival Imperial da Concórdia]]

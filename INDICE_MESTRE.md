@@ -86,6 +86,7 @@ Catálogo completo de todos os verbetes do arquipélago de Kozakura.
 * **[[Vida Cotidiana, Moeda e Etiqueta]]** — Guia prático para jogadores misturando a pompa cortesã de Asahichi e o cotidiano marcial das províncias: hierarquia, moedas (*ryō*, *bu*, *mon*, *koku*), gastronomia, *onsen* e viagens.
 * **[[Artes e Entretenimento]]** — Expressões culturais de Kozakura: Teatro Noh, Nikki Bungaku, pintura de Kanshu, poesia Waka, Cerimônia do Chá, Sumô sagrado e o jogo noturno do Hyaku Monogatari.
 * **[[Calendário e Festivais Sazonais]]** — As celebrações das quatro estações: Festival das Cerejeiras em Yarujima, Obon e a Noite do Trovão em honra a Gyoubu no verão, Contemplação da Lua em Asahichi no outono e o Rito das Auroras em Oojime no inverno.
+* **[[Grande Festival Imperial da Concórdia]]** — A última grande reunião pacífica dos clãs em Asahichi há 14 anos; célebre pelo discurso impressionante de Isshin Otsuke aos 16 anos e pela vitória humilhante das melhores amigas Sayuri Otsuke e Natsume Fujibayashi na caça ao tesouro das crianças.
 * **[[Glossário de Kozakura]]** — Guia de consulta rápida com os principais termos políticos, religiosos, artísticos, cotidianos e marciais usados na wiki e na mesa de jogo.
 
 ## Povos e Linhagens (`06_Povos_e_Linhagens/`)

@@ -28,7 +28,7 @@ Aos olhos do público, Michinaga apresenta-se como o guardião incansável da es
 
 Apesar da fachada impecável, nenhum homem acumula tanto poder em [[Asahichi]] sem projetar sombras longas. Nos salões de chá da nobreza menor e nos corredores silenciosos do palácio, circulam rumores persistentes — jamais provados, mas repetidos com cautela — sobre a verdadeira natureza das articulações de Michinaga.
 
-* **Aproximação com Kanshu:** Observadores atentos notaram que, nos últimos anos, mensageiros vindos de [[Kanshu|Otsukeichi]], em [[Kanshu]], recebem audiências privadas com Michinaga com uma frequência incomum. Sussurra-se que o estadista desenvolveu uma afinidade estratégica com o jovem e ambicioso [[Isshin Otsuke]], herdeiro do poderoso [[Clã Otsuke]], levantando dúvidas sobre que tipo de acordo poderia unir o maior cortesão da capital ao mais tradicional clã samurai do arquipélago.
+* **Aproximação com Kanshu:** Observadores atentos notaram que, nos últimos anos, mensageiros vindos de [[Kanshu|Otsukeichi]], em [[Kanshu]], recebem audiências privadas com Michinaga com uma frequência incomum. Sussurra-se que o estadista desenvolveu uma afinidade estratégica com o jovem e ambicioso [[Isshin Otsuke]], herdeiro do poderoso [[Clã Otsuke]] — vínculo cujas primeiras sementes teriam sido plantadas há quatorze anos, quando o rapaz então com dezesseis anos impressionou toda a corte com seu discurso no [[Grande Festival Imperial da Concórdia]] —, levantando dúvidas sobre que tipo de acordo poderia unir o maior cortesão da capital ao mais tradicional clã samurai do arquipélago.
 * **O Destino dos Inconvenientes:** Mais inquietante ainda é o padrão silencioso que cerca seus adversários políticos. Ministros que contestam suas nomeações fiscais, nobres que investigam suas concessões comerciais a Shou Lung ou mensageiros portando cartas comprometedoras têm o hábito desconcertante de cair em súbita desgraça — ou de desaparecer sem deixar rastros durante viagens rotineiras. Em voz baixíssima, alguns supersticiosos da corte chegam a mencionar nomes vindos do oeste distante, como as sombras lendárias de [[Mifune]], embora ninguém em sã consciência ouse associar tais boatos ao nome Fujiwara em público.
 
 Se Michinaga prepara o terreno para salvar o trono de um colapso inevitável ou para remodelar Kozakura à sua própria imagem, apenas o tempo — e os próximos movimentos das ilhas — revelará.
@@ -40,3 +40,4 @@ Se Michinaga prepara o terreno para salvar o trono de um colapso inevitável ou 
 * [[Isshin Otsuke]]
 * [[Clã Otsuke]]
 * [[Clã Fujibayashi]]
+* [[Grande Festival Imperial da Concórdia]]

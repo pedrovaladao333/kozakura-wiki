@@ -32,6 +32,8 @@ Entre os nomes que ocasionalmente escapam aos relatórios de espiões rivais, de
 
 Masayasu, Kagero, Sanzō, Hotaru, Renji, Chiyome, Tetsu, Shion, Hayato, Natsume.
 
+Poucos cortesãos ainda se recordam de que, na infância, durante o [[Grande Festival Imperial da Concórdia]], a reservada Natsume era melhor amiga de [[Sayuri Otsuke]], com quem venceu de forma humilhante a caça ao tesouro das crianças nos jardins de [[Asahichi]].
+
 Enquanto o restante de Kozakura marcha em direção a uma guerra aberta, Nagato Fujibayashi permanece imóvel na névoa de [[Mifune]], ouvindo os relatórios trazidos por seus filhos e sobrinhos — certo de que, seja quem for o vencedor no campo de batalha, todos continuarão batendo à sua porta no escuro.
 
 ## Ver Também
@@ -40,3 +42,5 @@ Enquanto o restante de Kozakura marcha em direção a uma guerra aberta, Nagato 
 * [[Os Sete Lanças e a Noite Pálida]]
 * [[Michinaga Fujiwara]]
 * [[Asahichi]]
+* [[Grande Festival Imperial da Concórdia]]
+* [[Sayuri Otsuke]]

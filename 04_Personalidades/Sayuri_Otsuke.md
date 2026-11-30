@@ -24,7 +24,7 @@ A vida de Sayuri começou sob o peso de uma perda que marcou sua família para s
 
 Apesar da timidez, seus talentos precoces chamaram a atenção de todos em Otsukeichi. Quem conheceu [[Tomoe Otsuke]] em vida costumava comentar que **Sayuri era extremamente parecida com a mãe** — não apenas nos traços, mas na aptidão extraordinária com o **arco**, demonstrando uma precisão serena que impressionava até os mestres mais severos do clã, e revelou igualmente um dom raro para a **pintura**, passando horas silenciosas longe dos salões formais com pincéis e tinta.
 
-Em contrapartida, Sayuri demonstrava total falta de paciência para cerimônias sociais, banquetes políticos e as intrigas minuciosas da vida cortesã — uma postura que chocava os anciãos arrogantes de [[Kanshu]] e alimentava o desprezo constante de [[Isshin Otsuke]].
+Em contrapartida, Sayuri demonstrava total falta de paciência para cerimônias sociais, banquetes políticos e as intrigas minuciosas da vida cortesã — uma postura que chocava os anciãos arrogantes de [[Kanshu]] e alimentava o desprezo constante de [[Isshin Otsuke]]. Uma das raras lembranças festivas associadas à sua infância ocorreu há quatorze anos, no [[Grande Festival Imperial da Concórdia]] em [[Asahichi]], quando Sayuri e sua melhor amiga, a jovem **Natsume Fujibayashi** (da família central de [[Nagato Fujibayashi]]), humilharam todos os outros herdeiros nobres ao vencer em tempo recorde a tradicional caça ao tesouro das crianças.
 
 ## A Afilhada do Trovão e o Desaparecimento
 
@@ -43,3 +43,5 @@ Nos mercados de Otsukeichi e nas conversas de viajantes pelas ilhas, especulaç�
 * [[Kanshu]]
 * [[A Invasão de Shou Lung]]
 * [[Tomoe Otsuke]]
+* [[Grande Festival Imperial da Concórdia]]
+* [[Nagato Fujibayashi]]
