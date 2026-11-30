@@ -39,4 +39,3 @@ Com o aumento recente dos fenômenos sobrenaturais e dos *Hyakki Yagyō* por tod
 * [[Murasaki Shikibu]]
 * [[Uesugi Kenshin]]
 * [[Yōkai e Folclore de Kozakura]]
-* [[Rumores e Mistérios do Arquipélago]]

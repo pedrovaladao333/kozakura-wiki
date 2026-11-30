@@ -43,7 +43,7 @@ ISLANDS = ["Taramuri", "Shinkoku", "Kanshu", "Iki", "Oojime", "Mifune", "Yarujim
 QUICK_ACCESS = [
     ("00_GUIA_DOS_JOGADORES", "Guia dos Jogadores", "Comece aqui: espécies, classes, origens e a Sessão 0.", "筆"),
     ("00_BIBLIA_DO_CENARIO", "Bíblia do Cenário", "A visão panorâmica do arquipélago e das forças em conflito.", "卷"),
-    ("Rumores_e_Misterios_do_Arquipelago", "Rumores e Mistérios", "Sussurros de taverna, ganchos de aventura e segredos.", "噂"),
+    ("Cronologia_e_Eras_de_Kozakura", "Cronologia e Eras", "Da criação das ilhas ao crepúsculo da Era Shirakawa.", "史"),
     ("INDICE_MESTRE", "Índice Mestre", "O catálogo completo de todos os verbetes da enciclopédia.", "目"),
 ]
 

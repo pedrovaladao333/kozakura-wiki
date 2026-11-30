@@ -32,7 +32,6 @@ Outrora um evento raro e restrito a noites específicas do verão ou a lugares p
 
 ## Ver Também
 * [[Yōkai e Folclore de Kozakura]]
-* [[Rumores e Mistérios do Arquipélago]]
 * [[Kenzaburo Masamune]]
 * [[Casa Termal da Garça Branca]]
 * [[Onmyōdō e as Artes Mágicas]]

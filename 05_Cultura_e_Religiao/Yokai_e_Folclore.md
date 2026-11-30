@@ -36,7 +36,7 @@ Embora os [[Povos e Linhagens de Kozakura|Tengu]] sejam frequentemente vistos co
 
 Entre todos os terrores do folclore kozakurano, nenhum paralisa tanto o sangue quanto o **Hyakki Yagyō** — a *Parada Noturna dos Cem Demônios*. Nessas noites sombrias, dezenas ou centenas de *yōkai* de todas as formas reúnem-se em uma procissão ensurdecedora de tambores, flautas dissonantes, risadas e chamas azuladas, marchando pelas estradas desertas e varrendo qualquer mortal imprudente que permaneça fora de casa sem a proteção de selos do [[Onmyōdō e as Artes Mágicas|Onmyōdō]].
 
-Historicamente, tais procissões eram raras e quase sempre restritas a noites específicas do verão. Nos últimos tempos, contudo, viajantes e patrulheiros dos [[Caçadores de Yōkai]] têm alertado sobre um **aumento inquietante na frequência dos Hyakki Yagyō** em diversas ilhas — um presságio sombrio que alimenta os [[Rumores e Mistérios do Arquipélago]] e desperta preocupação até nos salões de [[Asahichi]].
+Historicamente, tais procissões eram raras e quase sempre restritas a noites específicas do verão. Nos últimos tempos, contudo, viajantes e patrulheiros dos [[Caçadores de Yōkai]] têm alertado sobre um **aumento inquietante na frequência dos Hyakki Yagyō** em diversas ilhas — um presságio sombrio que alimenta boatos por todo o arquipélago e desperta preocupação até nos salões de [[Asahichi]].
 
 ## Ver Também
 * [[Os Kami]]
@@ -46,4 +46,3 @@ Historicamente, tais procissões eram raras e quase sempre restritas a noites es
 * [[Oojime]]
 * [[Artes e Entretenimento]]
 * [[Caçadores de Yōkai]]
-* [[Rumores e Mistérios do Arquipélago]]

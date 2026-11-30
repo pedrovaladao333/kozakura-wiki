@@ -38,4 +38,3 @@ Hoje, suas galerias inundadas tornaram-se um ninho temível de assombrações ma
 * [[A Invasão de Shou Lung]]
 * [[Yōkai e Folclore de Kozakura]]
 * [[Os Kami]]
-* [[Rumores e Mistérios do Arquipélago]]

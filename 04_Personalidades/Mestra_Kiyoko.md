@@ -33,7 +33,7 @@ A grande obsessão prática de Mestra Kiyoko nos últimos anos é proteger o Cen
 
 ## A Sombra dos Cinco Pergaminhos
 
-Mestra Kiyoko jamais esqueceu a partida silenciosa de sua mestra para a expedição fatal em Faerûn há quarenta anos. Nos bastidores do pavilhão, murmura-se que Kiyoko sabe mais do que admite sobre os lendários **[[Relíquias e Tesouros Lendários|cinco pergaminhos de invocação proibidos]]** que Takiyasha-hime ocultou em um templo isolado antes de morrer. Se ela guarda pistas de sua localização para protegê-los de mãos erradas — ou para impedir que alguém os desperte em meio à guerra civil que se aproxima —, apenas seus pássaros de papel saberiam dizer — especialmente agora, quando o aumento alarmante dos *Hyakki Yagyō* descrito nos [[Rumores e Mistérios do Arquipélago]] a tem mantido acordada noite após noite.
+Mestra Kiyoko jamais esqueceu a partida silenciosa de sua mestra para a expedição fatal em Faerûn há quarenta anos. Nos bastidores do pavilhão, murmura-se que Kiyoko sabe mais do que admite sobre os lendários **[[Relíquias e Tesouros Lendários|cinco pergaminhos de invocação proibidos]]** que Takiyasha-hime ocultou em um templo isolado antes de morrer. Se ela guarda pistas de sua localização para protegê-los de mãos erradas — ou para impedir que alguém os desperte em meio à guerra civil que se aproxima —, apenas seus pássaros de papel saberiam dizer — especialmente agora, quando o aumento alarmante dos *Hyakki Yagyō* relatado pelos [[Caçadores de Yōkai]] a tem mantido acordada noite após noite.
 
 ## Ver Também
 * [[Asahichi]]
@@ -44,4 +44,3 @@ Mestra Kiyoko jamais esqueceu a partida silenciosa de sua mestra para a expediç
 * [[Presença de Shou Lung em Kozakura]]
 * [[Igreja de Ilmater]]
 * [[Princesa Takiyasha-hime]]
-* [[Rumores e Mistérios do Arquipélago]]

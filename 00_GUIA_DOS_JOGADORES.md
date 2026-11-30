@@ -128,7 +128,6 @@ Antes da Sessão 0, experimente responder em duas ou três frases a estas cinco 
 * [[Povos e Linhagens de Kozakura]]
 * [[Onmyōdō e as Artes Mágicas]]
 * [[Cronologia e Eras de Kozakura]]
-* [[Rumores e Mistérios do Arquipélago]]
 * [[Caçadores de Yōkai]]
 * [[Guilda dos Ferreiros Místicos]]
 * [[Trupes de Teatro Noh e Círculos de Bardos]]

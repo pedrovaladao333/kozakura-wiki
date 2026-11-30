@@ -38,4 +38,3 @@ Entre as dezenas de grupos que viajam pelas sete ilhas, dois círculos destacam-
 * [[Murasaki Shikibu]]
 * [[Sei Shōnagon]]
 * [[Casa Termal da Garça Branca]]
-* [[Rumores e Mistérios do Arquipélago]]

@@ -35,4 +35,3 @@ Junto ao pátio de trás, protegido por um telhado de bambu, existe um grande pa
 * [[Vida Cotidiana, Moeda e Etiqueta]]
 * [[Caçadores de Yōkai]]
 * [[Takeda Shingen]]
-* [[Rumores e Mistérios do Arquipélago]]
