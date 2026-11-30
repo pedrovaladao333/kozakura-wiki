@@ -3,36 +3,27 @@ titulo: Castelo de Azuchi
 categoria: Local
 regiao: Shinkoku
 era: Atual
-resumo: A revolucionária e opulenta fortaleza erguida por Oda Nobunaga no sul de Shinkoku; uma torre monumental de pedra, ouro e pólvora que desafia abertamente a estética clássica das mansões imperiais de Asahichi.
+resumo: A fortaleza de pedra e ouro de Oda Nobunaga no sul de Shinkoku — uma ruptura com a arquitetura tradicional e uma afronta à capital.
 tags: [geografia, castelo, shinkoku, oda-nobunaga, arquitetura, politica, marco]
 ---
 
 # Castelo de Azuchi
 
-> *"Em Asahichi erguem-se pavilhões baixos para contemplar a lua que passa; em Azuchi, Nobunaga ergueu uma montanha de pedra e ouro para lembrar ao céu quem governa a terra."*
-> — Comentário de um emissário estrangeiro ao avistar as muralhas do sul de [[Shinkoku]]
+O **Castelo de Azuchi**, numa colina no sul de [[Shinkoku]], é a sede de [[Oda Nobunaga]]. O palácio de [[Asahichi]] é baixo, de madeira clara e jardins. Azuchi é alto, de pedra, ouro e canhões.
 
-## Visão Geral
+## O Castelo
 
-Erguido sobre uma colina estratégica no sul de [[Shinkoku]], dominando as estradas comerciais e vigiando o horizonte rumo ao centro da ilha, o **Castelo de Azuchi** é a sede de poder de **[[Oda Nobunaga]]** — e o monumento arquitetônico mais chocante já construído em Kozakura.
+Nobunaga reuniu pedreiros, carpinteiros, pintores e engenheiros de todo o arquipélago, além de técnicos de Shou Lung e de Faerûn.
 
-Enquanto o Palácio Imperial do [[Imperador Shirakawa]] em [[Asahichi]] preserva a elegância horizontal das antigas mansões de madeira clara, biombos delicados e jardins murmurantes, Azuchi é uma declaração estrondosa de uma nova era: vertical, fortificado, opulento e intimidador.
+* **Torre (*tenshu*):** Sete andares sobre muralhas de pedra encaixada sem argamassa, com telhados escuros e ornamentos dourados visíveis de longe.
+* **Interior:** Salões forrados de folha de ouro, biombos com dragões e tigres e salas para a [[Artes e Entretenimento|cerimônia do chá]], com mais luxo que os banquetes de [[Michinaga Fujiwara]].
+* **Cidade-castelo:** Ao pé da colina, Nobunaga aboliu pedágios e guildas fechadas. Circulam ali mercadores, armeiros, estrangeiros e missionários da [[Igreja de Ilmater]] ligados a [[Padre Francisco de Suzail]], sob a vigilância de *ashigaru* com arcabuzes.
 
-## Uma Maravilha de Pedra, Ouro e Modernidade
+## Uma Afronta
 
-Azuchi rompe com séculos de arquitetura militar kozakurana. Em vez de um simples forte de madeira e paliçadas erguido para sobreviver a um cerco temporário, Nobunaga reuniu pedreiros, carpinteiros, pintores e engenheiros de todo o arquipélago — além de conselheiros técnicos vindos de rotas de Shou Lung e das caravelas de Faerûn — para criar um palácio-fortaleza inédito:
-
-* **A Torre Principal (*Tenshu*):** Elevando-se em sete andares vertiginosos acima de muralhas colossais de pedra encaixada sem argamassa, a torre central ostenta telhados escuros com ornamentos dourados que brilham a quilômetros de distância.
-* **Salões de Ouro e Estética Desafiadora:** Seu interior combina o luxo extremo com o pragmatismo militar. Os andares superiores abrigam salões revestidos de folhas de ouro, telas pintadas com dragões e tigres em escala monumental e salas refinadas para a [[Artes e Entretenimento|Cerimônia do Chá]], exibindo riqueza capaz de ofuscar até os banquetes de [[Michinaga Fujiwara]].
-* **A Cidade-Castelo Livre:** Aos pés da colina estende-se uma cidade comercial vibrante onde Nobunaga aboliu pedágios antigos e guildas fechadas. Mercadores, armeiros, estudiosos estrangeiros e até missionários da [[Igreja de Ilmater]] ligados a [[Padre Francisco de Suzail]] circulam sob o olhar atento das guarnições de arcabuzeiros *ashigaru*.
-
-## Um Insulto Silencioso à Capital
-
-Para os cortesãos de [[Asahichi]] e os tradicionalistas do [[Clã Otsuke]] em [[Kanshu]], o Castelo de Azuchi é mais do que uma fortaleza: é uma provocação insuportável. Cada pedra de suas torres anuncia que o centro de gravidade de Kozakura está se deslocando das praias perfumadas de [[Taramuri]] para o aço e a pólvora de [[Shinkoku]]. Nos salões de chá da capital, já se sussurra que Nobunaga não construiu Azuchi para servir ao trono — mas para substituí-lo.
+Para a corte e para o [[Clã Otsuke]], Azuchi é uma provocação: anuncia que o poder está saindo de [[Taramuri]] para Shinkoku. Na capital já se diz que Nobunaga não construiu o castelo para servir ao trono, mas para substituí-lo.
 
 ## Ver Também
 * [[Oda Nobunaga]]
 * [[Shinkoku]]
-* [[Asahichi]]
-* [[Igreja de Ilmater]]
-* [[Shinshiro]]
+* [[Padre Francisco de Suzail]]

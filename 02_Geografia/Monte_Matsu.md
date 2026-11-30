@@ -3,46 +3,30 @@ titulo: Monte Matsu
 categoria: Local
 regiao: Shinkoku
 era: Atual
-resumo: A maior e mais imponente montanha de Shinkoku; território indomado de templos budistas antiquíssimos, monges guerreiros, Tengus e yōkai primordiais, célebre por ter sido o palco onde Kenzaburo cortou o trovão.
+resumo: A maior montanha de Shinkoku, fora do domínio de qualquer daimyō — templos antigos, monges guerreiros, Tengu, yōkai e o cume onde Kenzaburo partiu o raio.
 tags: [geografia, montanha, shinkoku, monte-matsu, budismo, tengu, yokai, gyoubu, kenzaburo-masamune]
 ---
 
 # Monte Matsu
 
-> *"Nuvens brancas envolvem o pico onde nenhum senhor ousa fincar sua bandeira; quem sobe o Monte Matsu buscando conquista encontra apenas o silêncio dos sinos antigos — e olhos que não são humanos observando entre os pinheiros."*
-> — Crônica dos peregrinos de [[Shinkoku]]
+O **Monte Matsu**, no sul de [[Shinkoku]], é a montanha mais alta e mais venerada de Kozakura. É cercado de karsts, desfiladeiros com névoa e florestas antigas de cedro e pinheiro.
 
-## Visão Geral
+Nenhum daimyō manda ali. Nem [[Oda Nobunaga]], que domina as planícies ao redor, tentou subir.
 
-Erguendo-se com majestade severa sobre o sul de [[Shinkoku]], o **Monte Matsu** é a maior, mais alta e mais venerada montanha de toda Kozakura. Cercado por uma paisagem labiríntica de karsts verticais, desfiladeiros enevoados e florestas seculares de cedros e pinheiros retorcidos, o maciço funciona como uma fronteira viva entre o mundo dos homens e o domínio ancestral do sobrenatural.
+## O Cume do Trovão
 
-Embora os exércitos de [[Oda Nobunaga]] avancem pelas planícies vizinhas e as disputas de [[Shinshiro]] fervam ao norte, o Monte Matsu e os karsts ao seu redor permanecem **território livre do domínio de qualquer daimyō**. Para cartógrafos, generais e coletores de impostos, trata-se de uma terra inexplorada e profundamente perigosa — um refúgio que exige reverência absoluta de quem ousa pisar em suas trilhas de pedra.
+Há cinquenta anos, no topo da montanha, o jovem [[Kenzaburo Masamune]] se pôs entre seu amigo [[Gyoubu]] e o dragão Rairyu e partiu ao meio o raio do dragão com uma espada comum.
 
-## O Cume do Trovão Partido
+Hoje as cristas têm pequenos santuários de pedra a Gyoubu, com cordas *shimenawa* e lâminas quebradas deixadas por espadachins. Dizem que os trovões ali soam mais agudos, como aço batendo.
 
-Na memória popular de Kozakura, o Monte Matsu ocupa um lugar sagrado desde a época da [[A Invasão de Shou Lung]]. Foi em seu cume varrido por tempestades, há cinquenta anos, que o jovem [[Kenzaburo Masamune]] interpôs-se diante de seu amigo [[Gyoubu]] e partiu ao meio, com uma espada comum, o relâmpago disparado pelo dragão Rairyu.
+## Quem Vive Lá
 
-Desde então, pequenos santuários de pedra dedicados a [[Gyoubu]] foram erguidos ao longo das cristas mais altas, marcados por cordas sagradas (*shimenawa*) e oferendas de lâminas quebradas deixadas por espadachins peregrinos. Diz-se que as tempestades no topo do Monte Matsu têm um som diferente das de qualquer outro lugar do arquipélago — mais agudo, como o choque de aço celestial.
-
-## Os Guardiões das Alturas
-
-O motivo pelo qual nenhum senhor da guerra jamais ousou anexar o Monte Matsu ou os templos encravados nos karsts vizinhos não é apenas a inclinação mortal de seus penhascos, mas os habitantes que chamam a montanha de lar:
-
-* **Os Templos Budistas e os Monges Guerreiros:** Construídos há séculos em terraços de pedra suspensos sobre abismos, mosteiros antiquíssimos preservam bibliotecas de sutras perdidos e tradições espirituais anteriores ao próprio esplendor de [[Asahichi]]. Seus salões não são habitados apenas por eruditos pacíficos, mas por ordens disciplinadas de **monges guerreiros (*sōhei*)** — cujo guardião mais célebre é o colossal [[Musashibō Benkei]] — e por **monges praticantes do [[Onmyōdō e as Artes Mágicas|Shugendō e de magia ascética]]** que dominam ritos antigos de proteção, purificação e invocação elemental.
-* **Os Clãs de Tengu:** Nos picos mais altos e nas florestas inacessíveis de cedros vivem comunidades reclusas de **[[Povos e Linhagens de Kozakura|Tengu]]** — guerreiros e ascetas de feições corvídeas, célebres em todo o arquipélago por sua maestria incomparável na esgrima e por seu temperamento orgulhoso e imprevisível. Raramente descem às vilas humanas, exceto para testar um espadachim de renome, punir invasores arrogantes ou — como narra a célebre lenda antiga de [[Minamoto no Yoshitsune]] — acolher e treinar algum jovem mortal extraordinário que ouse adentrar suas florestas.
-* **Yōkai Antigos e Poderosos:** Nas cavernas profundas dos karsts, nas cachoeiras ocultas e nos vales onde a luz do sol quase não toca o solo habitam *yōkai* antigos e terrivelmente poderosos — entidades muito mais velhas e conscientes do que as criaturas errantes dos pântanos de [[Taramuri]]. Eles toleram a presença respeitosa dos monges mais antigos e dos Tengu, mas reagem com fúria devastadora contra qualquer tentativa humana de derrubar suas florestas, minerar suas rochas ou marchar exércitos por seus domínios.
-
-## Um Bastião Diante da Nova Era
-
-Enquanto [[Oda Nobunaga]] consolida seu poder nas terras baixas do sul de [[Shinkoku]], a relação entre o conquistador pragmatista e os mosteiros autônomos do Monte Matsu tornou-se fonte de apreensão silenciosa. Até o momento, nem mesmo Nobunaga testou seriamente a paciência dos monges guerreiros, dos Tengu e dos *yōkai* da montanha. Ainda assim, os sinos de bronze dos templos antigos ressoam pelas névoas ao entardecer como um aviso constante: impérios sobem e caem nas planícies, mas o Monte Matsu não se curva a nenhum mortal.
+* **Monges:** Mosteiros de séculos em terraços sobre abismos, com bibliotecas de sutras perdidos. Abrigam *sōhei* (monges guerreiros), cujo guardião mais famoso é [[Musashibō Benkei]], e ascetas do [[Onmyōdō e as Artes Mágicas|Shugendō]].
+* **Tengu:** Comunidades reclusas nos picos e cedrais mais altos. Espadachins orgulhosos e imprevisíveis, só descem para testar um guerreiro famoso, punir um invasor ou, como na lenda de [[Minamoto no Yoshitsune]], treinar um jovem excepcional. Ver [[Povos e Linhagens de Kozakura]].
+* **Yōkai antigos:** Nas cavernas e cachoeiras vivem yōkai muito mais velhos e conscientes que os dos pântanos de [[Taramuri]]. Toleram monges e Tengu, mas atacam quem tenta derrubar a floresta, minerar ou passar com exércitos.
 
 ## Ver Também
 * [[Shinkoku]]
-* [[Kenzaburo Masamune]]
 * [[Gyoubu]]
-* [[Oda Nobunaga]]
-* [[Shinshiro]]
-* [[Onmyōdō e as Artes Mágicas]]
-* [[Povos e Linhagens de Kozakura]]
-* [[Minamoto no Yoshitsune]]
+* [[Kenzaburo Masamune]]
 * [[Musashibō Benkei]]

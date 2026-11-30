@@ -3,45 +3,33 @@ titulo: Yarujima
 categoria: Local
 regiao: Yarujima
 era: Atual
-resumo: A ilha das peregrinações e das cerejeiras; lar da cidade sagrada de Senpou, do Grande Santuário Xintoísta, dos torneios tradicionais de Sumô e do mais célebre Festival das Cerejeiras de Kozakura.
+resumo: A ilha sagrada da peregrinação — a cidade de Senpou, o Grande Santuário, o sumô e o Festival das Cerejeiras.
 tags: [geografia, ilha, yarujima, senpou, peregrinacao, kami, sumo, cerejeiras]
 ---
 
 # Yarujima
 
-> *"Sob as pétalas que caem sem pressa sobre as escadarias de pedra, o samurai despe a armadura e o mercador esquece o preço do sal; em Yarujima, até a guerra parece um sonho distante."*
-> — Diário de viagem de um peregrino vindo de [[Asahichi]]
-
-## Visão Geral
-
-Menor em extensão do que as grandes massas de terra como [[Shinkoku]] ou [[Taramuri]], **Yarujima** ocupa um lugar único no coração espiritual e cultural de Kozakura. Longe das forjas enfumaçadas de [[Shinshiro]], das intrigas venenosas da corte ou da aspereza gelada de [[Oojime]], Yarujima é a ilha da peregrinação, da celebração sazonal e do descanso da alma.
-
-Sua economia e sua identidade giram quase inteiramente em torno do **turismo religioso e das grandes festividades**. Durante a maior parte do ano, barcos repletos de devotos, nobres ociosos, mercadores em busca de bênçãos, artistas itinerantes e lutadores de todo o arquipélago cruzam o mar para pisar em suas praias serenas e subir as alamedas de cedro rumo à cidade de **Senpou**.
+**Yarujima** é pequena, mas é o centro religioso de Kozakura. Vive de peregrinação e festivais: o ano todo chegam devotos, nobres, mercadores, artistas e lutadores rumo à cidade de **Senpou**.
 
 ## Senpou e o Grande Santuário
 
-A principal cidade da ilha, **Senpou**, desenvolveu-se organicamente ao pé de um bosque sagrado milenar, funcionando como uma vasta cidade-hospedaria voltada para receber viajantes de todas as classes sociais. Suas ruas estreitas e impecavelmente limpas são ladeadas por estalagens tradicionais (*ryokan*), casas de banho termais, oficinas de amuletos de madeira (*omamori*), vendedores de doces de arroz e lanternas de papel que brilham até alta madrugada.
+Senpou cresceu ao pé de um bosque sagrado e funciona como uma grande hospedaria: *ryokan*, casas de banho, oficinas de *omamori*, doces de arroz e lanternas acesas até tarde.
 
-Acima da cidade, acessível por centenas de degraus ladeados por portões *torii* vermelhos, ergue-se o **Grande Santuário Xintoísta de Yarujima** — o mais venerado complexo sagrado dedicado a **Amaterasu** e aos grandes [[Os Kami|Kami]] de todo o arquipélago, guardado há tempos imemoriais pelo quase folclórico [[Mestre Ryōzen]]. Construído em madeira de cipreste sem um único prego de ferro e reconstruído cerimonialmente segundo ritos seculares, o santuário é considerado solo neutro: mesmo em tempos de tensão crescente entre [[Kanshu]], [[Shinkoku]] e [[Taramuri]], sacar uma arma dentro de seus limites é visto como sacrilégio imperdoável.
+Acima da cidade, depois de centenas de degraus e portões *torii*, fica o **Grande Santuário de Yarujima**, dedicado a Amaterasu e aos grandes [[Os Kami|Kami]]. É feito de cipreste sem um único prego e reconstruído periodicamente em cerimônia. Seu guardião é o quase lendário [[Mestre Ryōzen]]. O santuário é solo neutro: sacar uma arma ali é sacrilégio.
 
-## Sumô e o Festival das Cerejeiras
+## Sumô e Cerejeiras
 
-Dois eventos tornam Yarujima célebre de uma ponta a outra de Kozakura:
+* **Sumô:** Nos ringues sagrados de Senpou, o sumô é uma oferenda aos Kami (ver [[Artes e Entretenimento]]). Os torneios reúnem lutadores patrocinados por clãs, guildas e templos. O maior astro é [[Ōzora, o Colosso de Quatro Braços]].
+* **Festival das Cerejeiras:** Toda primavera as encostas ficam rosadas e, por algumas semanas, Yarujima vira o centro social do arquipélago. Nobres de [[Asahichi]] como o [[Príncipe Genji]] e [[Lady Sarashina]] se misturam a poetas e peregrinos.
 
-* **As Lutas Tradicionais de Sumô:** Muito mais do que um espetáculo esportivo — e pilar das [[Artes e Entretenimento|artes tradicionais]] do arquipélago —, o sumô praticado nos ringues sagrados de Senpou é um ritual vivo oferecido para entreter e apaziguar os [[Os Kami|Kami]]. Grandes torneios realizados ao longo do ano reúnem lutadores colossais patrocinados por clãs, guildas mercantis e templos. A purificação da arena com sal, a batida rítmica dos pés para afastar espíritos malignos e o choque brutal de corpos atraem multidões fervorosas, sobretudo quando entra na arena a maior celebridade viva de Senpou: [[Ōzora, o Colosso de Quatro Braços]].
-* **O Festival das Cerejeiras:** A cada primavera, as encostas ao redor de Senpou explodem em um mar rosado de cerejeiras em flor. Durante algumas semanas efêmeras, Yarujima torna-se o centro social de todo o arquipélago. Nobres de [[Asahichi]] — incluindo, em anos passados, figuras como o vaidoso [[Príncipe Genji]] e observadoras atentas como [[Lady Sarashina]] — misturam-se a poetas, músicos de *biwa* e peregrinos comuns sob as árvores para contemplar a beleza passageira das flores.
+## Fora da Guerra
 
-## Uma Ilha à Margem da Tempestade
+Sem ferro nem posição estratégica, Yarujima é deixada em paz. Por isso mesmo, espiões de [[Oda Nobunaga]], mensageiros de [[Isshin Otsuke]] e agentes do [[Clã Fujibayashi]] se cruzam ali disfarçados de peregrinos.
 
-Por não possuir minas de ferro nem posição estratégica decisiva para a guerra naval, Yarujima costuma ser deixada em paz pelos senhores da guerra que dilaceram o restante do arquipélago. Ainda assim, nos becos tranquilos de Senpou e sob os pavilhões floridos do festival, espiões de [[Oda Nobunaga]], mensageiros de [[Isshin Otsuke]] e agentes invisíveis do [[Clã Fujibayashi]] frequentemente se cruzam disfarçados de peregrinos — aproveitando o único lugar de Kozakura onde inimigos mortais ainda podem dividir a mesma estrada sem desembainhar a espada — contanto que não se aventurem longe demais nas florestas escuras da ilha após o anoitecer, onde a temida [[Yōkai e Folclore de Kozakura|cabeça em chamas de um antigo Oni]] ainda assombra as trilhas isoladas.
+À noite, longe da cidade, as florestas são perigosas: a [[Yōkai e Folclore de Kozakura|cabeça em chamas de um antigo oni]] assombra as trilhas.
 
 ## Ver Também
-* [[Os Kami]]
-* [[Asahichi]]
-* [[Shinkoku]]
-* [[Lady Sarashina]]
 * [[Mestre Ryōzen]]
 * [[Ōzora, o Colosso de Quatro Braços]]
-* [[Artes e Entretenimento]]
-* [[Yōkai e Folclore de Kozakura]]
+* [[Os Kami]]
 * [[Calendário e Festivais Sazonais]]

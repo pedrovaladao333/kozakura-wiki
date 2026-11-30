@@ -3,7 +3,7 @@ titulo: Bíblia do Cenário — Kozakura
 categoria: Referência Geral
 regiao: Arquipélago de Kozakura
 era: Crepúsculo da Era Shirakawa
-resumo: Visão panorâmica do arquipélago de Kozakura, suas sete ilhas principais, seu momento histórico e as forças que ameaçam a paz imperial.
+resumo: Visão geral de Kozakura — as sete ilhas, o momento histórico e as forças que ameaçam a paz imperial.
 tags: [visao-geral, kozakura, historia, geografia]
 ---
 
@@ -14,33 +14,32 @@ tags: [visao-geral, kozakura, historia, geografia]
 
 ## O Momento Presente
 
-Kozakura vive no fio tênue entre a memória de uma era dourada e o presságio de uma guerra civil. Ao contrário dos grandes impérios continentais, o arquipélago jamais se desenvolveu de maneira uniforme: cada uma de suas grandes ilhas amadureceu sob ventos próprios, criando um choque profundo entre dois mundos.
+Kozakura é um arquipélago à beira da guerra civil. No sul, em [[Asahichi]], a corte do [[Imperador Shirakawa]] vive de poesia, etiqueta e ritual. No norte e no oeste, senhores da guerra erguem fortalezas, forjam aço e disputam território.
 
-No extremo sul, na capital de [[Asahichi]], a corte do [[Imperador Shirakawa]] preserva o esplendor delicado das artes, da poesia e da etiqueta palaciana. Nas ilhas ao norte e a oeste, contudo, senhores da guerra, samurais e clãs ambiciosos erguem fortalezas, forjam aço e disputam influência com a crueza de uma nova era marcial.
+## Meio Século de Paz
 
-## A Sombra de Meio Século
+Há cinquenta anos, o império continental de Shou Lung invadiu o arquipélago. [[Kenzaburo Masamune]] uniu clãs rivais sob o Trono Imperial, lutou ao lado dos Sete Lanças e derrotou o invasor em [[Mifune]].
 
-A paz que ainda sustenta o arquipélago nasceu há cinquenta anos, quando o colossal império continental de Shou Lung lançou suas frotas contra as costas kozakuranas. Diante da aniquilação iminente, [[Kenzaburo Masamune]] — reverenciado como o maior samurai da história — uniu clãs historicamente rivais ao lado dos Sete Lanças sob o estandarte do Trono Imperial e repeliu o invasor na batalha decisiva de [[Mifune]].
+Seguiram-se duas gerações de estabilidade. Shirakawa reinou protegido pelos [[Ceifeiros do Trovão]], 46 guerreiros do [[Clã Masamune]], e a inimizade com Shou Lung virou comércio.
 
-Dessa vitória emergiram duas gerações de estabilidade. O reinado do [[Imperador Shirakawa]] consolidou-se sob a proteção incansável dos [[Ceifeiros do Trovão]], a guarda de elite de quarenta e seis guerreiros do [[Clã Masamune]]. Com o passar das décadas, mudanças políticas na própria Shou Lung e a estatura diplomática de Kenzaburo transformaram a antiga inimizade em um comércio intenso, quebrando séculos de isolamento.
+Há dez anos, Kenzaburo, já velho, sumiu da vida pública. Desde então os clãs se armam, o imperador se refugia nas cerimônias e missionários da [[Igreja de Ilmater]], vindos de Sembia e Cormyr, espalham uma fé estrangeira.
 
-Na última década, porém, o alicerce dessa ordem começou a ceder. Envelhecido, [[Kenzaburo Masamune]] afastou-se da vida pública, deixando um vácuo silencioso que nenhum decreto imperial consegue preencher. Enquanto o imperador mergulha cada vez mais na pompa dos rituais palacianos, grandes clãs expandem seus exércitos e alianças, ao mesmo tempo em que missionários da [[Igreja de Ilmater]], vindos de Sembia e Cormyr, trazem uma fé estrangeira que desperta tanto devoção quanto hostilidade.
+## As Sete Ilhas
 
-## As Ilhas de Kozakura
-
-| Ilha | Posição | Centros Principais | Perfil |
+| Ilha | Posição | Centros | Perfil |
 | :--- | :--- | :--- | :--- |
-| [[Taramuri]] | Extremo Sul | [[Asahichi]] | Sede do Trono Imperial, coração diplomático e comercial, protegida ao norte por charnecas infestadas de yōkai. |
-| [[Shinkoku]] | Centro (SO–NE) | [[Shinshiro]], [[Monte Matsu]] | A maior e mais longa ilha; centro metalúrgico, celeiro de arroz a leste, lar de templos budistas antigos e palco da ascensão de [[Oda Nobunaga]]. |
-| [[Kanshu]] | Noroeste de Shinkoku | Otsukeichi | Pradarias férteis, cavalos de guerra, artes tradicionais e berço do antiquíssimo [[Clã Otsuke]]. |
-| [[Iki]] | Extremo Leste | Tahara, Aisai | Ilha pobre de pescadores e bambuzais, celebrada e ressentida por ser a terra natal do [[Clã Masamune]]. |
-| [[Oojime]] | Extremo Nordeste | Oga | Terras geladas e mágicas de taiga e neve eterna, lar do resiliente Povo Ainu e dos Korobokuru, em comércio com os Nortenhos. |
-| [[Mifune]] | Extremo Oeste | Abiko | Ilha isolada de karsts, planícies e praias marcadas pela guerra contra Shou Lung; reduto de rōnin e do temido [[Clã Fujibayashi]]. |
-| [[Yarujima]] | Ilha Sagrada | Senpou | Ilha de peregrinação e turismo religioso, lar do Grande Santuário Xintoísta, das lutas tradicionais de Sumô e do Festival das Cerejeiras. |
+| [[Taramuri]] | Sul | [[Asahichi]] | Sede do trono e porto comercial; charnecas com yōkai ao norte. |
+| [[Shinkoku]] | Centro | [[Shinshiro]], [[Monte Matsu]] | A maior ilha: ferro, arroz, templos budistas e o avanço de [[Oda Nobunaga]]. |
+| [[Kanshu]] | Noroeste | Otsukeichi | Pradarias, cavalos de guerra e o [[Clã Otsuke]]. |
+| [[Iki]] | Leste | Tahara, Aisai | Ilha pobre de pescadores; terra natal do [[Clã Masamune]]. |
+| [[Oojime]] | Nordeste | Oga | Neve e taiga; Povo Ainu, Korobokuru e comércio com os Nortenhos. |
+| [[Mifune]] | Oeste | Abiko | Karsts e praias de guerra; rōnin e o [[Clã Fujibayashi]]. |
+| [[Yarujima]] | Ilha sagrada | Senpou | Peregrinação, Grande Santuário, sumô e Festival das Cerejeiras. |
 
-## Fé, Espíritos e Magia
+## Fé e Magia
 
-Em Kozakura, o sagrado não habita apenas os céus distantes: os [[Os Kami|Kami]] — desde grandes divindades como Amaterasu, Susanoo, Ryūjin e [[Gyoubu|Gyoubu-raikami]] até os espíritos de montanhas, rios e lares — são presenças reais cuja ação molda o destino das ilhas. Ao lado do culto ancestral aos Kami e dos antigos templos budistas de [[Shinkoku]], a chegada da [[Igreja de Ilmater]] introduziu uma teologia estrangeira centrada na compaixão e no sofrimento, enquanto as tradições locais de [[Onmyōdō e as Artes Mágicas]] traduzem a magia do mundo em talismãs, sutras e harmonia elemental.
+Os [[Os Kami|Kami]] são presenças reais: Amaterasu, Susanoo, Ryūjin, [[Gyoubu|Gyoubu-raikami]] e incontáveis espíritos locais. Convivem com os templos budistas de [[Shinkoku]], com a recém-chegada [[Igreja de Ilmater]] e com a magia de talismãs e sutras do [[Onmyōdō e as Artes Mágicas|Onmyōdō]].
 
 ## Para Jogadores
-Se você está criando seu personagem para uma campanha neste cenário, comece pelo [[00_GUIA_DOS_JOGADORES|Guia dos Jogadores — Criando Personagens em Kozakura]] e confira também [[Vida Cotidiana, Moeda e Etiqueta]].
+
+Comece pelo [[00_GUIA_DOS_JOGADORES|Guia dos Jogadores]] e por [[Vida Cotidiana, Moeda e Etiqueta]].
