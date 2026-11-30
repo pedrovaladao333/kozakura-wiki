@@ -3,38 +3,32 @@ titulo: Lady Sarashina
 categoria: Personalidade
 regiao: Taramuri
 era: Atual
-resumo: Nobre residente no Palácio Imperial cuja juventude marcada por longas viagens a tornou uma das raras conhecedoras da geografia real de Kozakura na corte de Asahichi.
+resumo: Nobre do Palácio Imperial que passou a juventude viajando pelas províncias e hoje é quem melhor conhece a geografia real do arquipélago.
 tags: [personalidade, corte-imperial, geografia, literatura, asahichi]
 ---
 
 # Lady Sarashina
 
-> *"Criada nos confins das províncias orientais, mais longe ainda do que o fim da estrada, eu crescia sonhando com os contos da capital; agora que habito o palácio, são as estradas, os rios e o perfil das montanhas distantes que me visitam nos sonhos."*
+> *"Criada nos confins das províncias orientais, mais longe ainda do que o fim da estrada, eu crescia sonhando com os contos da capital."*
 > — *Diário de Sarashina*
 
-## Visão Geral
+**Lady Sarashina** é uma dama da nobreza que vive no palácio de [[Asahichi]]. Parece mais uma entre as muitas damas cultas da corte, mas sabe algo raro ali dentro: como Kozakura é de verdade.
 
-**Lady Sarashina** é uma dama da nobreza residente no Palácio Imperial de [[Asahichi]]. À primeira vista, parece apenas mais uma figura serena e contemplativa entre as dezenas de mulheres cultas que servem à corte do [[Imperador Shirakawa]]. Contudo, ela carrega um tesouro extremamente raro dentro dos muros dourados da capital: o conhecimento direto, vivido e minucioso da geografia de Kozakura.
+A maioria dos nobres nunca saiu de [[Taramuri]] e conhece as outras ilhas pelos biombos pintados. Sarashina passou a infância e a juventude viajando com o pai, um antigo governador de província.
 
-Enquanto a maioria dos aristocratas de [[Asahichi]] jamais se afastou mais do que alguns quilômetros das praias confortáveis de [[Taramuri]] — tratando as outras ilhas como abstrações pintadas em biombos —, Lady Sarashina passou a infância e a juventude viajando por províncias distantes ao lado de seu pai, um antigo governador provincial.
+## Os Cadernos
 
-## A Cartógrafa da Memória
+Na estrada, anotava tudo: as correntes entre Taramuri e [[Shinkoku]], os passos nevados em volta de [[Shinshiro]], as trilhas de peregrinação do [[Monte Matsu]], os costumes de [[Kanshu]], as alamedas de [[Yarujima]] e relatos de marinheiros sobre [[Mifune]] e [[Oojime]].
 
-Durante seus anos na estrada e no mar, Sarashina desenvolveu o hábito de registrar tudo o que via em cadernos detalhados: as correntes marítimas entre [[Taramuri]] e [[Shinkoku]], os passos nevados que cercam [[Shinshiro]], as rotas de peregrinação que sobem os karsts antigos próximos ao [[Monte Matsu]], os costumes das pradarias de [[Kanshu]], as alamedas floridas de peregrinação em [[Yarujima]] e até relatos colhidos de marinheiros que avistaram as brumas de [[Mifune]] ou os portos gelados de [[Oojime]].
+Lembra em que estação cada passo fecha pela neve, que ventos atrasam os barcos no estreito de [[Iki]] e quais [[Os Kami|kami]] guardam cada ponte. É modesta e sonhadora, mas estudiosos e emissários consultam seus cadernos às escondidas.
 
-Sua memória geográfica não se limita a nomes de rios e aldeias; ela se lembra das estações em que cada passo de montanha fecha pela neve, dos ventos que atrasam barcos no estreito de [[Iki]] e das lendas locais sobre os [[Os Kami|kami]] que guardam cada ponte ou encruzilhada. Por isso, embora mantenha um temperamento modesto e sonhador, seus apontamentos são consultados em segredo tanto por estudiosos quanto por emissários que precisam cruzar o arquipélago sem depender apenas de mapas antiquados.
+## Na Corte
 
-## Lugar na Corte
+Fica fora da briga entre [[Sei Shōnagon]] e [[Murasaki Shikibu]], embora admire Murasaki desde menina. O [[Imperador Shirakawa]] a convida para tomar chá e descrever montanhas e templos que ele nunca verá.
 
-No palácio, Lady Sarashina mantém-se deliberadamente à margem da guerra ácida entre [[Sei Shōnagon]] e [[Murasaki Shikibu]], embora nutra profunda admiração pelos escritos de Murasaki — tendo sonhado desde menina em ler cada volume dos contos da capital. O próprio [[Imperador Shirakawa]] gosta de convidá-la para tardes de chá onde lhe pede descrições das montanhas e templos que ele jamais verá com os próprios olhos.
-
-Para viajantes, diplomatas ou aventureiros recém-chegados a [[Asahichi]], uma conversa tranquila com Lady Sarashina nos jardins do palácio costuma valer mais do que uma biblioteca inteira de tratados oficiais sobre o arquipélago.
+Para um viajante recém-chegado à capital, uma conversa com ela vale mais que qualquer tratado oficial.
 
 ## Ver Também
 * [[Asahichi]]
-* [[Taramuri]]
-* [[Shinkoku]]
 * [[Murasaki Shikibu]]
 * [[Imperador Shirakawa]]
-* [[Yarujima]]
-* [[Povos e Linhagens de Kozakura]]

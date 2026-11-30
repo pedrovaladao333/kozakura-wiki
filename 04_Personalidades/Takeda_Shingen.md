@@ -3,36 +3,32 @@ titulo: Takeda Shingen
 categoria: Personalidade
 regiao: Shinkoku
 era: Atual
-resumo: O "Tigre dos Arrozais Orientais" de Shinkoku; estrategista veterano, administrador brilhante e mestre da cavalaria pesada que governa o celeiro do leste em rivalidade lendária com Uesugi Kenshin e alerta constante contra Oda Nobunaga.
+resumo: O Tigre dos Arrozais Orientais — estrategista veterano que comanda a cavalaria mais temida de Shinkoku e os celeiros do leste.
 tags: [personalidade, daimyo, shinkoku, guerra, estrategia, takeda-shingen]
 ---
 
 # Takeda Shingen
 
 > *"Veloz como o vento, silencioso como a floresta, voraz como o fogo, inabalável como a montanha."*
-> — *Fūrinkazan*, estandarte de guerra de Takeda Shingen
+> — *Fūrinkazan*, estandarte de Takeda Shingen
 
-## Visão Geral
+**Takeda Shingen**, o **Tigre dos Arrozais Orientais**, governa as planícies chuvosas do leste de [[Shinkoku]]. É estrategista veterano, administrador meticuloso e comanda a cavalaria de choque mais temida da ilha.
 
-Se o norte gelado de [[Shinkoku]] pertence à fúria devota de [[Uesugi Kenshin]], as planícies ricas e chuvosas do leste curvam-se diante da mente afiada de **Takeda Shingen**. Conhecido como o **Tigre dos Arrozais Orientais**, Shingen é um estrategista veterano, governador minucioso e comandante da mais temida cavalaria de choque de [[Shinkoku]].
+Sob sua bandeira estão os celeiros do leste, incluindo o **Clã Asano**. Isso lhe dá o maior estoque de arroz e a economia mais estável de Shinkoku. Shingen sabe que guerras longas se vencem com diques, impostos justos, estradas secas e suprimento garantido.
 
-Reunindo sob sua bandeira os celeiros fartos do leste — incluindo casas prósperas como o **Clã Asano** —, Shingen controla o maior suprimento de arroz e a economia agrícola mais estável da ilha. Enquanto outros daimyōs veem apenas a glória do combate, Shingen compreende que guerras longas são vencidas por diques bem construídos, impostos justos, estradas secas e suprimentos que jamais falham.
+## Governo e Guerra
 
-## O Mestre do Fūrinkazan
+Em suas terras, escreveu leis que protegem camponeses dos abusos de samurais menores e construiu grandes obras de irrigação. Os celeiros ficam cheios mesmo em ano de tufão.
 
-Ao contrário dos aristocratas ociosos de [[Asahichi]] ou dos senhores impulsivos que caíram diante de [[Oda Nobunaga]], Takeda Shingen governa com uma mistura rara de rigor e sabedoria prática. Em suas províncias orientais, ele codificou leis claras que protegem os camponeses contra abusos de samurais menores, construiu obras monumentais de irrigação que aproveitam a umidade constante trazida do oceano e manteve os celeiros cheios mesmo em anos de tufões.
+Em campo, é conhecido pelo estandarte *Fūrinkazan* e pelas cargas de cavalaria, muitas vezes montada em cavalos de [[Kanshu]]. Sua longa rivalidade com [[Uesugi Kenshin]] produziu as batalhas mais estudadas de Kozakura, sem que nenhum dos dois conseguisse destruir o outro.
 
-No campo de batalha, seu exército é célebre pelo estandarte *Fūrinkazan* ("Vento, Floresta, Fogo, Montanha") e por suas cargas devastadoras de cavalaria — frequentemente equipadas com montarias compradas das coudelarias de [[Kanshu]]. Sua longa rivalidade contra [[Uesugi Kenshin]] produziu alguns dos confrontos táticos mais estudados de Kozakura, nos quais ambos os generais testaram limites de estratégia sem jamais conseguir destruir um ao outro.
+## Esperando
 
-## Olhos Voltados para Shinshiro e o Sul
+Muitos em [[Asahichi]] e Kanshu acham que Shingen é o único general capaz de vencer os arcabuzeiros de [[Oda Nobunaga]] em campo aberto.
 
-A ascensão brutal de [[Oda Nobunaga]] no sul de [[Shinkoku]] colocou Takeda Shingen no centro das atenções de todo o arquipélago. Muitos observadores em [[Asahichi]] e [[Kanshu]] acreditam que Shingen é o único general vivo com recursos, paciência e genialidade tática suficientes para esmagar os arcabuzeiros de Nobunaga em campo aberto.
-
-Contudo, Shingen não age por precipitação. Ele acompanha de perto o caos político em [[Shinshiro]], sabendo que o ferro da cidade central decidirá a próxima década de guerra. Embora desconfie profundamente das manipulações de [[Isshin Otsuke]] e mantenha distância da corte envelhecida do [[Imperador Shirakawa]], seus agentes observam cada movimento do sul — esperando o instante exato em que o Tigre deverá deixar os arrozais do leste para marchar sobre a estrada central.
+Ele não tem pressa. Acompanha a briga em [[Shinshiro]], sabendo que o ferro de lá vai decidir a próxima década. Desconfia de [[Isshin Otsuke]], mantém distância da corte e espera o momento de sair dos arrozais para a estrada central.
 
 ## Ver Também
 * [[Shinkoku]]
 * [[Uesugi Kenshin]]
 * [[Oda Nobunaga]]
-* [[Shinshiro]]
-* [[Clã Otsuke]]

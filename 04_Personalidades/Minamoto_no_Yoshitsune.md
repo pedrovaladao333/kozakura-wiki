@@ -3,44 +3,35 @@ titulo: Minamoto no Yoshitsune
 categoria: Personalidade
 regiao: Shinkoku
 era: Era das Guerras Fragmentadas (Histórico)
-resumo: O brilhante e trágico estrategista da Era das Guerras Fragmentadas; exilado na infância, teria sido treinado na esgrima pelos Tengu do Monte Matsu antes de vencer batalhas impossíveis e cair por traição.
+resumo: O general das antigas guerras civis, treinado pelos Tengu do Monte Matsu, que venceu batalhas impossíveis e morreu traído.
 tags: [personalidade, lenda, historia, shinkoku, monte-matsu, tengu, guerra]
 ---
 
 # Minamoto no Yoshitsune
 
-> *"As flores da montanha caem no auge do seu brilho, antes que o vento de verão as murche; assim também o guerreiro perfeito conhece a vitória plena apenas um instante antes da traição."*
-> — Balada de *biwa* da *Crônica de Yoshitsune*, cantada em todo o arquipélago
+**Minamoto no Yoshitsune** é o herói trágico da [[Cronologia e Eras de Kozakura|Era das Guerras Fragmentadas]]: um gênio militar ousado e compassivo cuja glória despertou a inveja de quem ele servia.
 
-## Visão Geral
+É o tema favorito do teatro e das canções de *biwa*, de [[Asahichi]] a [[Shinshiro]]. Poetas como [[Murasaki Shikibu]] o admiram; generais de [[Shinkoku]] e [[Kanshu]] estudam suas campanhas.
 
-Se [[Kenzaburo Masamune]] é o grande herói da história recente de Kozakura, **Minamoto no Yoshitsune** é o arquétipo trágico das antigas eras de guerra civil. Vivendo séculos atrás, durante o auge caótico da [[Cronologia e Eras de Kozakura|Era das Guerras Fragmentadas]], Yoshitsune entrou para a imortalidade como um gênio militar sem paralelos — um comandante ágil, audacioso e compassivo cuja glória despertou a inveja mortal daqueles a quem servia.
+## Os Tengu
 
-Sua história é o tema mais popular do teatro tradicional e das canções de *biwa* de [[Asahichi]] a [[Shinshiro]], inspirando tanto a admiração melancólica de poetas como [[Murasaki Shikibu]] quanto o estudo tático rigoroso de comandantes contemporâneos em [[Shinkoku]] e [[Kanshu]].
+Órfão de um clã derrotado, foi mandado ainda menino para um mosteiro no [[Monte Matsu]] — um jeito de os inimigos tirá-lo da política sem matar uma criança.
 
-## O Discípulo dos Tengu no Monte Matsu
+Toda noite ele fugia para as florestas proibidas da montanha. Os **[[Povos e Linhagens de Kozakura|Tengu]]** notaram sua coragem e o treinaram em segredo por anos: passos sobre pedras molhadas, saltos e uma esgrima rápida que nenhum dojo conhecia.
 
-Órfão de um clã derrotado ainda na infância durante as intermináveis guerras civis de [[Shinkoku]], o jovem Yoshitsune foi enviado a um mosteiro isolado nas encostas do [[Monte Matsu]] para ser criado como monge — uma forma educada de seus inimigos afastá-lo da política sem manchar as mãos com o sangue de uma criança.
+## Vitória e Traição
 
-O plano teve o efeito oposto. Em vez de limitar-se aos sutras, o menino escapava todas as noites para as florestas densas de cedros e desfiladeiros proibidos da montanha. Segundo a tradição unânime do arquipélago, sua determinação silenciosa atraiu a atenção dos orgulhosos **[[Povos e Linhagens de Kozakura|Tengu]]** que habitam os picos do [[Monte Matsu]]. Impressionados pela leveza e pela coragem do garoto humano, os guerreiros corvídeos passaram anos treinando-o em segredo — ensinando-lhe passos impossíveis sobre rochas escorregadias, saltos acrobáticos e uma esgrima veloz que nenhum dojo das planícies conhecia.
+Adulto, mudou a guerra em Shinkoku. Fugia das batalhas de atrito, descia penhascos tidos como intransponíveis, levava barcos por correntes perigosas sob tempestade e vencia exércitos muito maiores.
 
-## Gênio Militar e Queda Trágica
+Seus superiores, com medo de serem ofuscados, se voltaram contra ele assim que o perigo passou. Caçado pelas províncias que tinha salvado, fugiu para o norte nevado, onde foi cercado e morto com poucos seguidores.
 
-Quando atingiu a maturidade e desceu do [[Monte Matsu]], Yoshitsune transformou a arte da guerra em [[Shinkoku]]. Recusando-se a lutar batalhas previsíveis de atrito, liderou ataques ousados descendo penhascos que seus adversários julgavam intransponíveis, manobrou barcos menores através de correntes traiçoeiras sob tempestades e venceu forças várias vezes maiores do que as suas.
+## Hoje
 
-Sua reputação, porém, selou seu destino. Temendo que o carisma e as vitórias brilhantes do jovem general eclipsassem sua própria autoridade, seus superiores políticos — e antigos aliados invejosos — voltaram-se contra ele assim que a ameaça imediata passou. Caçado pelas mesmas províncias que havia salvo, Yoshitsune fugiu rumo ao norte nevado de [[Shinkoku]], onde foi cercado e morto em uma última resistência heroica ao lado de um punhado de seguidores leais.
-
-## A Sombra de Yoshitsune Hoje
-
-Séculos depois, a memória de Minamoto no Yoshitsune continua surpreendentemente viva no tabuleiro político atual de Kozakura:
-
-* **Nos Estudos de Guerra:** Tanto os tradicionalistas do [[Clã Otsuke]] em [[Kanshu]] quanto o pragmatista [[Oda Nobunaga]] em [[Shinkoku]] estudam as campanhas de Yoshitsune — os primeiros reverenciando sua elegância marcial, o segundo admirando sua recusa em obedecer às regras previsíveis dos inimigos.
-* **No Monte Matsu:** Monges guerreiros e viajantes ainda apontam uma clareira antiga cercada de cedros gigantes nas encostas altas como o local onde Yoshitsune cruzou espadas de madeira contra o rei dos Tengu.
-* **Na Cultura Popular:** O termo "simpatia pelo herói caído" nasceu diretamente das canções sobre Yoshitsune — lembrando a cada geração de Kozakura que, neste arquipélago, a grandeza no campo de batalha raramente protege um guerreiro das adagas da política.
+* **Estudo:** O [[Clã Otsuke]] admira sua elegância; [[Oda Nobunaga]], sua recusa em lutar do jeito esperado.
+* **Monte Matsu:** Monges ainda mostram a clareira onde ele teria duelado com espadas de madeira contra o rei dos Tengu.
+* **Cultura:** A expressão "simpatia pelo herói caído" vem das canções sobre ele.
 
 ## Ver Também
 * [[Monte Matsu]]
-* [[Cronologia e Eras de Kozakura]]
-* [[Shinkoku]]
 * [[Povos e Linhagens de Kozakura]]
-* [[Oda Nobunaga]]
+* [[Cronologia e Eras de Kozakura]]

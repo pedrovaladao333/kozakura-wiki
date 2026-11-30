@@ -3,37 +3,29 @@ titulo: Príncipe Genji
 categoria: Personalidade
 regiao: Taramuri
 era: Atual
-resumo: Filho adotivo menor do Imperador Shirakawa; um nobre vaidoso, mulherengo e desastrado que serve de fonte inesgotável de escândalos leves e humor na corte de Asahichi.
+resumo: Filho adotivo menor do Imperador Shirakawa — galanteador vaidoso e desastrado, fonte inesgotável de escândalos leves na corte.
 tags: [personalidade, corte-imperial, asahichi, nobreza]
 ---
 
 # Príncipe Genji
 
-> *"Se os suspiros das damas que se arrependem de tê-lo ouvido recitar poesia pudessem encher as velas de um navio, o Príncipe Genji já teria chegado a Shou Lung e voltado antes do jantar."*
-> — Dito anônimo ouvido nos jardins do Palácio Imperial
+O **Príncipe Genji** é filho adotivo menor do [[Imperador Shirakawa]]. Vive no palácio de [[Asahichi]] com títulos honoríficos, uma mesada generosa e nenhuma responsabilidade. Bonito, sempre perfumado e certo de ser irresistível, é a figura mais involuntariamente cômica da corte.
 
-## Visão Geral
+Enquanto ministros conspiram e daimyōs se armam, sua grande preocupação é combinar as mangas de seda com a estação, escrever poemas de amor exagerados e cortejar damas que prefeririam estar em outro lugar.
 
-O **Príncipe Genji** é um filho adotivo menor do [[Imperador Shirakawa]], mantido nos arredores do Palácio Imperial de [[Asahichi]] com títulos honoríficos, uma mesada generosa e rigorosamente nenhuma responsabilidade administrativa real. Bonito à primeira vista, impecavelmente perfumado e convencido de possuir um charme irresistível, Genji tornou-se a figura mais involuntariamente cômica da alta sociedade kozakurana.
+## Os Escândalos
 
-Enquanto ministros conspiram e senhores da guerra afiam espadas nas ilhas vizinhas, a principal preocupação do príncipe resume-se a escolher a combinação exata de mangas de seda para a estação, compor poemas de amor excessivamente dramáticos e tentar conquistar damas que, em sua grande maioria, prefeririam estar em qualquer outro lugar.
+Seus romances são lendários pelos motivos errados: cartas de amor entregues à esposa do ministro errado, serenatas sob a janela de um pavilhão vazio, versos de poetas antigos apresentados como seus e prontamente desmascarados por [[Sei Shōnagon]].
 
-## A Arte do Escândalo Inofensivo
+Ninguém o odeia de verdade. Não há maldade, só vaidade infantil e um otimismo indestrutível. O imperador suspira e perdoa; [[Michinaga Fujiwara]] o acha útil, porque ocupa os fofoqueiros com bobagens.
 
-Na corte tensa de [[Asahichi]], Genji cumpre o papel inesperado de válvula de escape. Suas façanhas amorosas são lendárias pelos motivos errados: cartas apaixonadas entregues por servos distraídos à esposa do ministro errado; serenatas de flauta executadas sob a janela de um pavilhão vazio; versos roubados de poetas antigos e atribuídos descaradamente à própria inspiração — prontamente desmascarados pela língua impiedosa de [[Sei Shōnagon]].
+## Fora do Palácio
 
-Apesar de sua fama de mulherengo inveterado e de sua falta notória de senso prático, Genji raramente desperta ódio genuíno. Não há malícia profunda em suas trapalhadas, apenas uma vaidade infantil e um otimismo indestrutível. O [[Imperador Shirakawa]] trata suas indiscrições com um suspiro indulgente, enquanto [[Michinaga Fujiwara]] o considera uma distração conveniente que mantém os fofoqueiros da corte ocupados com trivialidades em vez de assuntos de Estado.
+Os [[Ceifeiros do Trovão]] vivem resgatando Genji dos bairros mercantis, aonde ele vai "disfarçado" — qualquer peixeiro o reconhece de longe — atrás de romances "autênticos", sedas de Shou Lung ou preparativos extravagantes para o Festival das Cerejeiras em [[Yarujima]].
 
-## Entre a Corte e a Realidade
-
-Os [[Ceifeiros do Trovão]] frequentemente precisam resgatar o príncipe de situações embaraçosas nos bairros mercantis de [[Asahichi]], onde ele ocasionalmente se aventura disfarçado — com um disfarce tão chamativo que qualquer vendedor de peixe o reconhece à distância — em busca de romances "autênticos", de sedas exóticas trazidas de Shou Lung ou preparando comitivas extravagantes para o Festival das Cerejeiras em [[Yarujima]].
-
-Para os nobres mais cínicos, Genji é o símbolo perfeito da decadência inofensiva da corte imperial: um homem que se comporta como o herói trágico de um romance clássico de [[Murasaki Shikibu]], sem jamais perceber que o mundo fora dos muros do palácio está prestes a pegar fogo.
+Para os nobres mais cínicos, ele é o retrato da corte: alguém que se comporta como herói de um romance de [[Murasaki Shikibu]] sem perceber que o mundo lá fora está prestes a pegar fogo.
 
 ## Ver Também
 * [[Imperador Shirakawa]]
-* [[Asahichi]]
 * [[Sei Shōnagon]]
 * [[Murasaki Shikibu]]
-* [[Ceifeiros do Trovão]]
-* [[Yarujima]]

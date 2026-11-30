@@ -3,40 +3,30 @@ titulo: Imperador Shirakawa
 categoria: Personalidade
 regiao: Taramuri
 era: Atual
-resumo: O soberano idoso de Kozakura, figura central de duas gerações de esplendor palaciano que agora assiste, envolto em rituais, ao enfraquecimento de sua autoridade.
+resumo: O velho soberano de Kozakura, cada vez mais absorvido pelos rituais da corte enquanto sua autoridade real se esvai.
 tags: [personalidade, corte-imperial, asahichi, taramuri, politica]
 ---
 
 # Imperador Shirakawa
 
-> *"Mesmo quando o outono avança sobre o jardim do palácio, os crisântemos resistem à geada como se o tempo pudesse ser detido por decreto."*
-> — Poema atribuído à Corte de Asahichi no quadragésimo ano do reinado
+O **Imperador Shirakawa** ocupa o Trono do Crisântemo em [[Asahichi]] há décadas, e seu reinado se confunde com a paz que veio depois da [[A Invasão de Shou Lung]]. Para o povo, ainda é o elo sagrado com [[Os Kami|Amaterasu]]. Para os senhores da guerra, é um poder que envelheceu sem perceber que o mundo mudou.
 
-## Visão Geral
+Hoje, já velho, passa os dias em cerimônias — contemplação da lua, concursos de poesia, purificações, banquetes — e deixa o governo nas mãos dos conselheiros.
 
-O **Imperador Shirakawa** é o monarca soberano de Kozakura e a encarnação viva da continuidade imperial. Ocupando o Trono do Crisântemo em [[Asahichi]] há décadas, seu reinado tornou-se sinônimo da longa era de paz que se seguiu à vitória na [[A Invasão de Shou Lung]]. Para o povo comum das ilhas, Shirakawa ainda representa o vínculo sagrado entre o arquipélago, a luz solar de [[Os Kami|Amaterasu]] venerada em [[Yarujima]] e a ordem celestial; para os senhores de guerra que observam a capital à distância, porém, ele se tornou o retrato de um poder que envelheceu sem perceber que o mundo ao redor mudou.
+## Auge e Declínio
 
-Hoje em idade avançada, Shirakawa passa a maior parte de seus dias imerso no calendário minucioso das cerimônias palacianas — contemplações da lua, concursos de poesia, purificações rituais e banquetes musicais —, deixando o peso cotidiano da governança deslizar cada vez mais para as mãos de seus conselheiros.
+Jovem, Shirakawa sabia o quanto devia a [[Kenzaburo Masamune]]. Protegido por ele e pelos [[Ceifeiros do Trovão]], restaurou o prestígio da corte, apaziguou as províncias e fez de Asahichi um centro de arte e literatura. Também abriu os portos ao comércio com Shou Lung.
 
-## O Reinado Dourado e seu Declínio
+Por quase quarenta anos funcionou: os clãs temiam os Masamune e respeitavam o imperador. Com o sumiço de Kenzaburo, as ordens da capital passaram a ser recebidas em [[Shinkoku]] e [[Kanshu]] com atrasos educados, tributos incompletos e sorrisos ambíguos.
 
-Quando jovem, Shirakawa compreendeu com lucidez a dívida que o trono tinha para com [[Kenzaburo Masamune]]. Foi sob a sombra protetora do grande samurai — e com a criação dos [[Ceifeiros do Trovão]] como guarda pessoal da coroa — que o imperador pôde restaurar o prestígio da corte em [[Taramuri]], pacificar disputas entre províncias e transformar [[Asahichi]] em um farol de arte, literatura e arquitetura.
+## Na Corte
 
-Foi também sob sua chancela que Kozakura abriu cautelosamente seus portos ao comércio renovado com Shou Lung, aproveitando a estabilidade do pós-guerra para encher os cofres imperiais. Durante quase quarenta anos, o arranjo funcionou com harmonia rara: os clãs temiam a lâmina do [[Clã Masamune]] e reverenciavam o esplendor de Shirakawa.
+É gentil, culto e apegado às formas antigas, e cada vez mais distante da realidade das províncias. Gosta das disputas entre [[Murasaki Shikibu]] e [[Sei Shōnagon]], tolera com paciência paternal os escândalos do filho adotivo, o [[Príncipe Genji]], e ouve fascinado os relatos de viagem de [[Lady Sarashina]].
 
-A última década, contudo, cobrou seu preço. O envelhecimento e o afastamento de [[Kenzaburo Masamune]] privaram o imperador de seu pilar mais sólido. Sem a presença temível do velho herói para lembrar aos daimyōs o preço da insubordinação, as ordens enviadas de [[Asahichi]] passaram a ser recebidas com atrasos corteses, tributos incompletos e sorrisos ambíguos em [[Shinkoku]] e [[Kanshu]].
-
-## Vida na Corte
-
-Nos salões internos do Palácio Imperial, Shirakawa é visto como um homem gentil, erudito e profundamente apegado à beleza das formas antigas — mas também crescentemente distante da realidade dura das províncias. Ele aprecia as disputas literárias entre os salões de [[Murasaki Shikibu]] e [[Sei Shōnagon]], demonstra uma tolerância paternal pelos escândalos constantes de seu filho adotivo menor, o [[Príncipe Genji]], e ouve com fascínio nostálgico os relatos geográficos de [[Lady Sarashina]].
-
-Em assuntos de Estado, o monarca apoia-se quase inteiramente na eficiência silenciosa de [[Michinaga Fujiwara]]. Os poucos cortesãos que ainda tentam alertar o imperador sobre a movimentação de tropas em [[Shinkoku]] ou sobre as ambições de clãs estrangeiros raramente conseguem ultrapassar a barreira de protocolos e rituais que cerca a pessoa imperial. Ainda assim, Shirakawa mantém uma afeição genuína pelos [[Ceifeiros do Trovão]] e por [[Date Masamune]], tratando os quarenta e seis guerreiros como o último vestígio honrado de sua juventude.
+Nos assuntos de Estado, depende quase totalmente de [[Michinaga Fujiwara]]. Os poucos que tentam alertá-lo sobre tropas em Shinkoku raramente passam pela barreira de protocolos. Mantém afeição sincera pelos Ceifeiros e por [[Date Masamune]], que vê como o último resto honrado de sua juventude.
 
 ## Ver Também
 * [[Asahichi]]
 * [[Michinaga Fujiwara]]
-* [[Kenzaburo Masamune]]
 * [[Príncipe Genji]]
 * [[Ceifeiros do Trovão]]
-* [[Clã Masamune]]
-* [[Yarujima]]

@@ -3,38 +3,32 @@ titulo: Sei Shōnagon
 categoria: Personalidade
 regiao: Taramuri
 era: Atual
-resumo: Dama de companhia brilhante, arrogante e de língua afiada da Corte Imperial de Asahichi, célebre por suas listas mordazes e por sua rivalidade implacável com Murasaki Shikibu.
+resumo: Dama de companhia espirituosa e arrogante de uma facção rival da corte, autora de listas mordazes e antagonista literária de Murasaki Shikibu.
 tags: [personalidade, corte-imperial, literatura, asahichi]
 ---
 
 # Sei Shōnagon
 
-> *"Coisas detestáveis: alguém que tem pressa de partir, mas continua falando; um pregador sem graça; um convidado que comenta uma história antes que terminemos de contá-la; e qualquer pessoa que julgue a melancolia um substituto para a inteligência."*
-> — Adaptado de *O Livro do Travesseiro*, de Sei Shōnagon
+> *"Coisas detestáveis: alguém que tem pressa de partir, mas continua falando; um convidado que comenta uma história antes que terminemos de contá-la."*
+> — Adaptado de *O Livro do Travesseiro*
 
-## Visão Geral
+**Sei Shōnagon** tem a língua mais rápida do palácio de [[Asahichi]]. Serve a uma facção rival à de [[Michinaga Fujiwara]] e despreza mediocridade, lentidão e mau gosto — coisas que diz encontrar de sobra na corte do [[Imperador Shirakawa]].
 
-**Sei Shōnagon** é a língua mais rápida e temida do Palácio Imperial de [[Asahichi]]. Dama de companhia de uma facção cortesã rival àquela patrocinada por [[Michinaga Fujiwara]], ela transformou a observação cotidiana em uma arma de precisão. Vaidosamente consciente de seu próprio brilho, Sei Shōnagon não esconde seu desprezo pela mediocridade, pela lentidão de espírito ou pela falta de gosto estético — defeitos que ela afirma encontrar em abundância nos salões do [[Imperador Shirakawa]].
+Suas listas, de "coisas que fazem o coração bater mais forte" a "coisas exasperantes", circulam pela capital. Um elogio dela faz a reputação de um jovem cortesão; uma zombaria rende meses de risadinhas atrás dos leques.
 
-Seus cadernos de notas, ensaios breves e listas — catalogando desde "coisas que fazem o coração bater mais forte" até "coisas exasperantes" — circulam pela capital como verdadeiros termômetros sociais. Ser elogiado em uma linha de Sei Shōnagon pode elevar a reputação de um jovem cortesão da noite para o dia; ser ridicularizado por ela garante meses de risos abafados atrás de leques de seda.
+## Temperamento
 
-## Temperamento e Brilho
+Gosta de estar no centro: duelos de poesia, citações eruditas contra ministros arrogantes, provocações aos homens da corte. O [[Príncipe Genji]] é um alvo favorito; ela desmonta seus galanteios com uma frase e vira as costas.
 
-Diferente da discrição esperada das damas da nobreza, Sei Shōnagon floresce no centro das atenções. Ela adora desafios públicos de poesia clássica, duelos de citações eruditas com ministros arrogantes e provocações espirituosas dirigidas aos homens da corte — sendo o vaidoso [[Príncipe Genji]] um de seus alvos favoritos, cujos galanteios desajeitados ela costuma desarmar com uma única frase cortante antes de virar as costas.
+Sua estética é o *okashi*: o espirituoso, o vívido, o que brilha. Chuva no telhado de cedro, neve sobre roupa escarlate, a resposta certa na hora certa.
 
-Para ela, o mundo não deve ser lamentado, mas saboreado em seus detalhes mais vívidos: o som da chuva sobre telhados de cedro, o contraste da neve sobre roupas escarlates, a resposta perfeita dada no instante exato. Sua filosofia estética é o *okashi* — o encantador, o espirituoso, o que brilha sob a luz do dia.
+## Murasaki
 
-## O Duelo com Murasaki Shikibu
+A rivalidade com [[Murasaki Shikibu]] divide os salões literários. Sei acha a rival soturna, moralista e bajuladora dos Fujiwara, e chama seus escritos de "suspiros compridos demais para quem tem tão pouco humor". Quando as duas estão no mesmo banquete, o clima é pior que entre daimyōs inimigos.
 
-A animosidade entre Sei Shōnagon e [[Murasaki Shikibu]] divide os salões literários de [[Asahichi]] em dois campos irreconciliáveis. Mais do que uma disputa pessoal entre duas damas de facções políticas opostas, o conflito opõe duas visões de mundo: a audácia solar e insolente de Shōnagon contra a gravidade sombria e melancólica de Murasaki.
-
-Nos banquetes em que ambas comparecem, o silêncio entre seus respectivos círculos é mais tenso do que o de muitos encontros entre daimyōs rivais. Shōnagon considera a rival excessivamente soturna, moralista e bajuladora do círculo Fujiwara; em conversas privadas, refere-se aos escritos de Murasaki como "suspiros compridos demais para quem tem tão pouco humor".
-
-Ainda que sua arrogância lhe renda tantos inimigos quanto admiradores, até seus detratores reconhecem que, sem o veneno elegante de Sei Shōnagon — reverenciada como musa afiada por metade das [[Trupes de Teatro Noh e Círculos de Bardos]] de Kozakura —, a corte do [[Imperador Shirakawa]] seria infinitamente mais entediante.
+Tem tantos inimigos quanto admiradores, mas até os detratores admitem que, sem ela, a corte seria muito mais chata. Metade das [[Trupes de Teatro Noh e Círculos de Bardos]] a tem como musa.
 
 ## Ver Também
 * [[Murasaki Shikibu]]
-* [[Asahichi]]
-* [[Imperador Shirakawa]]
 * [[Príncipe Genji]]
 * [[Trupes de Teatro Noh e Círculos de Bardos]]
