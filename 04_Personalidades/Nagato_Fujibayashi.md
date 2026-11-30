@@ -30,16 +30,7 @@ O verdadeiro segredo da onipresença de Nagato não está apenas nos mercenário
 
 Entre os nomes que ocasionalmente escapam aos relatórios de espiões rivais, destacam-se dez membros dessa linhagem central:
 
-* **Masayasu Fujibayashi** *(filho mais velho)* — O herdeiro reservado e estrategista metódico que organiza os arquivos de informação nas cavernas dos karsts.
-* **Kagero Fujibayashi** *(filha)* — Mestra de disfarces e venenos sutis, frequentemente associada a rumores nas casas de chá nobres de [[Asahichi]].
-* **Sanzō Fujibayashi** *(filho)* — O rosto mais pragmático da família, suspeito de coordenar discretamente os intermediários e o equilíbrio de forças no porto sem lei de [[Mifune|Abiko]].
-* **Hotaru Fujibayashi** *(sobrinha)* — Especialista em mensageria cifrada e rotas marítimas noturnas entre [[Mifune]] e [[Taramuri]].
-* **Renji Fujibayashi** *(filho)* — Sabotador implacável cujos rastos costumam ser sussurrados sempre que um depósito de pólvora ou ponte estratégica arde em [[Shinkoku]].
-* **Chiyome Fujibayashi** *(sobrinha)* — Recrutadora de informantes entre artistas itinerantes, estalajadeiros e peregrinos que cruzam [[Yarujima]] e [[Shinshiro]].
-* **Tetsu Fujibayashi** *(sobrinho)* — Caçador silencioso especializado em emboscadas nos terrenos acidentados e nas charnecas perigosas.
-* **Shion Fujibayashi** *(filha)* — Diplomata fria encarregada de negociar contratos de altíssimo valor com emissários da alta nobreza.
-* **Hayato Fujibayashi** *(sobrinho)* — Batedor veloz e mestre em infiltração noturna dentro de castelos murados.
-* **Natsume Fujibayashi** *(sobrinha)* — Uma jovem membro menos comentada da família central; de temperamento mais reservado e observador do que os primos mais célebres, costuma passar despercebida pelos cronistas — justamente a qualidade que Nagato mais preza entre os seus.
+Masayasu, Kagero, Sanzō, Hotaru, Renji, Chiyome, Tetsu, Shion, Hayato, Natsume.
 
 Enquanto o restante de Kozakura marcha em direção a uma guerra aberta, Nagato Fujibayashi permanece imóvel na névoa de [[Mifune]], ouvindo os relatórios trazidos por seus filhos e sobrinhos — certo de que, seja quem for o vencedor no campo de batalha, todos continuarão batendo à sua porta no escuro.
 

@@ -9,8 +9,8 @@ tags: [personalidade, kanshu, cla-otsuke, desaparecida, artes, arco]
 
 # Sayuri Otsuke
 
-> *"A garça solitária não pede permissão ao jardim para alçar voo; quando o portão se abre ao amanhecer, restam apenas as marcas leves na relva e tinta ainda úmida sobre o papel."*
-> — Verso anônimo encontrado entre os pertences deixados em Otsukeichi
+> *"Aha... I mean, sure, I guess"*
+> – Sayuri Otsuke
 
 ## Visão Geral
 

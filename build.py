@@ -573,8 +573,8 @@ TEMPLATE = r"""<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kozakura — O Arquipélago do Crepúsculo</title>
-<meta name="description" content="Enciclopédia do cenário de Kozakura: o Arquipélago do Crepúsculo. __COUNT__ verbetes de história, geografia, clãs, personalidades, cultura e povos.">
+<title>Kozakura — Lore Homebrew do Forgotten Realms</title>
+<meta name="description" content="Enciclopédia do cenário de Kozakura: lore homebrew do Forgotten Realms. __COUNT__ verbetes de história, geografia, clãs, personalidades, cultura e povos.">
 <meta name="theme-color" content="#14111a">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23b8323a'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23f4ead5' font-family='serif'%3E桜%3C/text%3E%3C/svg%3E">
 <style>
@@ -923,7 +923,7 @@ $("#scrim").addEventListener("click", function(){ setNav(false); });
 /* ---------- home ---------- */
 function petals(n){ var h = ""; for (var i = 0; i < n; i++){ h += '<span class="petal" style="left:' + (10 + Math.random()*90).toFixed(1) + '%;top:' + (-10 + Math.random()*20).toFixed(1) + '%;animation-duration:' + (9 + Math.random()*9).toFixed(1) + 's;animation-delay:-' + (Math.random()*14).toFixed(1) + 's"></span>'; } return h; }
 function renderHome(){
-  document.title = "Kozakura — O Arquipélago do Crepúsculo";
+  document.title = "Kozakura — Lore Homebrew do Forgotten Realms";
   var total = Object.keys(A).length, words = 0, links = 0;
   Object.keys(A).forEach(function(k){ words += A[k].words; links += A[k].links.length; });
   var h = '<section class="hero">' + petals(14) +
@@ -935,7 +935,7 @@ function renderHome(){
       '<path d="M0 255 Q300 240 600 258 T1200 250 L1200 300 L0 300Z" fill="rgba(18,6,14,.95)"/>' +
     '</svg>' +
     '<div class="eyebrow">Enciclopédia da campanha · D&amp;D</div>' +
-    '<h1>Kozakura<em>O Arquipélago do Crepúsculo</em></h1>' +
+    '<h1>Kozakura<em>Lore Homebrew do Forgotten Realms</em></h1>' +
     '<p class="sub">Sete ilhas suspensas entre a memória de uma era dourada e o presságio da guerra civil — onde a poesia da corte imperial encontra o aço dos clãs samurais, e os yōkai voltam a marchar nas noites sem lua.</p>' +
     '<blockquote>“O som do sino de Gion Shōja ecoa a impermanência de todas as coisas; a cor das flores de sāla revela a verdade de que o próspero há de declinar.”<cite>— Heike Monogatari</cite></blockquote>' +
     '<div class="stats"><span><b>' + total + '</b> verbetes</span><span><b>7</b> ilhas</span><span><b>' + links + '</b> conexões</span><span><b>' + Math.round(words/1000) + ' mil</b> palavras de lore</span></div>' +
@@ -971,7 +971,7 @@ function renderHome(){
   main.innerHTML = h;
   $("#homeRand").addEventListener("click", randomArticle);
 }
-function footer(){ return '<div class="foot">Kozakura — O Arquipélago do Crepúsculo · ' + Object.keys(A).length + ' verbetes · cenário de campanha para Dungeons &amp; Dragons</div>'; }
+function footer(){ return '<div class="foot">Kozakura — Lore Homebrew do Forgotten Realms · ' + Object.keys(A).length + ' verbetes · cenário de campanha para Dungeons &amp; Dragons</div>'; }
 function rowHtml(slug, extra){
   var a = A[slug];
   return '<a href="#' + slug + '" data-slug="' + slug + '"><b>' + esc(a.title) + '</b><span class="c">' + esc(extra || a.category) + '</span><p>' + esc(a.summary) + '</p></a>';
