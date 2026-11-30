@@ -18,6 +18,10 @@ O **Clã Otsuke** é a mais antiga e tradicional casa guerreira de toda Kozakura
 
 Essa antiguidade moldou profundamente o caráter da casa — e alimenta até hoje lendas sobre tesouros ancestrais guardados em seus cofres, como a [[Relíquias e Tesouros Lendários|armadura lendária do Clã Otsuke]] que, segundo crônicas antigas, caminhava e lutava por conta própria séculos atrás. Em todo o arquipélago, os Otsuke são reconhecidos simultaneamente por sua excelência impecável nas artes marciais — sobretudo a cavalaria e o arco —, por seu patrocínio rigoroso à pintura tradicional e por uma **arrogância autocentrada** que raramente disfarçam ao lidar com outros clãs.
 
+## O Vermelho Otsuke
+
+A cor oficial do Clã Otsuke é o **vermelho**. Ela tinge estandartes, flâmulas, arreios e selas, mas é sobretudo nas armaduras que se impõe: **toda armadura Otsuke é laqueada de vermelho**, do *ashigaru* mais humilde ao próprio senhor da casa. Ver uma coluna vermelha despontar no horizonte das pradarias é, em qualquer canto do arquipélago, sinal inequívoco de que a cavalaria de [[Kanshu]] está em marcha.
+
 ## Cultura, Orgulho e Desprezo pela Corte
 
 Embora mantenha relações formais com o trono de [[Asahichi]], o Clã Otsuke nutre um desprezo mal disfarçado pela pompa cortesã do [[Imperador Shirakawa]]. Nos salões de Otsukeichi, a vida palaciana de [[Taramuri]] é vista como decadente, fraca e excessivamente submissa a mercadores estrangeiros de Shou Lung e a pregadores da [[Igreja de Ilmater]].

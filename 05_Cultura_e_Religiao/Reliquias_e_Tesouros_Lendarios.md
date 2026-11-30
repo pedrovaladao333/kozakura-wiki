@@ -22,7 +22,7 @@ A mais célebre arma de toda a história kozakurana. Originalmente pertencente a
 
 ## A Armadura Viva do Clã Otsuke
 
-Guardada sob sigilo absoluto em algum cofre ou salão ancestral de [[Kanshu|Otsukeichi]], a **Armadura Lendária do [[Clã Otsuke]]** remonta aos primeiros séculos da [[Cronologia e Eras de Kozakura|Era das Guerras Fragmentadas]], quando o clã fundou o próprio modelo Samurai–Daimyō. De placas escuras finamente trabalhadas e aura solene, a armadura é cercada por uma lenda inquietante repetida pelos veteranos de [[Kanshu]]: afirma-se que, **centenas de anos atrás, ela caminhava e lutava por conta própria**, defendendo as muralhas de Otsukeichi mesmo sem nenhum guerreiro vivo dentro dela. Hoje permanece imóvel e silenciosa — embora muitos se perguntem se [[Isshin Otsuke]] já tentou descobrir como despertá-la novamente.
+Guardada sob sigilo absoluto em algum cofre ou salão ancestral de [[Kanshu|Otsukeichi]], a **Armadura Lendária do [[Clã Otsuke]]** remonta aos primeiros séculos da [[Cronologia e Eras de Kozakura|Era das Guerras Fragmentadas]], quando o clã fundou o próprio modelo Samurai–Daimyō. De placas laqueadas no vermelho do clã — escurecido pelos séculos até quase a cor de sangue seco —, finamente trabalhadas e de aura solene, a armadura é cercada por uma lenda inquietante repetida pelos veteranos de [[Kanshu]]: afirma-se que, **centenas de anos atrás, ela caminhava e lutava por conta própria**, defendendo as muralhas de Otsukeichi mesmo sem nenhum guerreiro vivo dentro dela. Hoje permanece imóvel e silenciosa — embora muitos se perguntem se [[Isshin Otsuke]] já tentou descobrir como despertá-la novamente.
 
 ## A Kusarigama de Kuroda Jinbei
 
